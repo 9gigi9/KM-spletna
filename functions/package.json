@@ -7,9 +7,7 @@
   },
   "scripts": {
     "build": "tsc",
-    "build:watch": "tsc --watch",
-    "deploy": "firebase deploy --only functions",
-    "logs": "firebase functions:log"
+    "build:watch": "tsc --watch"
   },
   "dependencies": {
     "@googleapis/drive": "^27.1.0",

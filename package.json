@@ -7,7 +7,11 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:kvizmojster": "node dist/kvizmojster/server/server.mjs"
+    "serve:ssr:kvizmojster": "node dist/kvizmojster/server/server.mjs",
+    "deploy:functions:dev": "firebase deploy --only functions -P dev",
+    "deploy:functions:prod": "firebase deploy --only functions -P prod",
+    "logs:dev": "firebase functions:log -P dev",
+    "logs:prod": "firebase functions:log -P prod"
   },
   "private": true,
   "dependencies": {

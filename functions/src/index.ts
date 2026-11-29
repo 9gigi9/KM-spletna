@@ -23,7 +23,7 @@ const driveClient = drive({
 export const stripeWebhook = onRequest(
   {
     secrets: [stripeSecretKey, stripeWebhookSecret],
-    serviceAccount: 'deljenje-kvizov@kvizmojster-3a4d4.iam.gserviceaccount.com',
+    serviceAccount: `deljenje-kvizov@${process.env.GCLOUD_PROJECT}.iam.gserviceaccount.com`,
   },
   async (req, res) => {
     const stripe = new Stripe(stripeSecretKey.value());

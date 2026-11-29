@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "kvizmojster-3a4d4"
+    "default": "kvizmojsterdev",
+    "dev": "kvizmojsterdev",
+    "prod": "kvizmojster-3a4d4"
   }
 }
