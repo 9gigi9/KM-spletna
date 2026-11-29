@@ -29,15 +29,20 @@ export class QuizService {
     );
   }
 
-  // security rules deny the read if the user hasn't bought the quiz
-  getQuizUrl(quizId: string): Observable<string | null> {
+  getQuizGoogleFileId(quizId: string): Observable<string | null> {
     if (!this.firestore) {
       return of(null);
     }
     return from(getDoc(doc(this.firestore, 'quizzes', quizId))).pipe(
-      map((snapshot) => (snapshot.exists() ? snapshot.data()['url'] : null)),
+      map((snapshot) => {
+        const googleFileId = snapshot.data()?.['googleFileId'] ?? null;
+        if (!googleFileId) {
+          console.error(`quiz ${quizId} has no googleFileId`);
+        }
+        return googleFileId;
+      }),
       catchError((error) => {
-        console.log('get quiz url error: ' + error);
+        console.log('get quiz file id error: ' + error);
         return of(null);
       }),
     );

@@ -1,4 +1,6 @@
+import { auth, drive } from '@googleapis/drive';
 import { initializeApp } from 'firebase-admin/app';
+import { getAuth } from 'firebase-admin/auth';
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import { logger, setGlobalOptions } from 'firebase-functions';
 import { onRequest } from 'firebase-functions/https';
@@ -11,10 +13,18 @@ initializeApp();
 const stripeSecretKey = defineSecret('STRIPE_SECRET_KEY');
 const stripeWebhookSecret = defineSecret('STRIPE_WEBHOOK_SECRET');
 
-// home quizzes are sold with payment links; the app adds the buyer's uid as
-// client_reference_id and each stripe product has metadata quizIds=quiz-1,quiz-2
+const driveClient = drive({
+  version: 'v3',
+  auth: new auth.GoogleAuth({
+    scopes: ['https://www.googleapis.com/auth/drive'],
+  }),
+});
+
 export const stripeWebhook = onRequest(
-  { secrets: [stripeSecretKey, stripeWebhookSecret] },
+  {
+    secrets: [stripeSecretKey, stripeWebhookSecret],
+    serviceAccount: 'deljenje-kvizov@kvizmojster-3a4d4.iam.gserviceaccount.com',
+  },
   async (req, res) => {
     const stripe = new Stripe(stripeSecretKey.value());
     let event: Stripe.Event;
@@ -36,14 +46,20 @@ export const stripeWebhook = onRequest(
     ) {
       const session = event.data.object;
       if (session.payment_status === 'paid') {
-        await writePurchases(stripe, session);
+        try {
+          await handlePurchase(stripe, session);
+        } catch (error) {
+          logger.error('handling paid session failed', session.id, error);
+          res.sendStatus(500);
+          return;
+        }
       }
     }
     res.sendStatus(200);
   },
 );
 
-async function writePurchases(stripe: Stripe, session: Stripe.Checkout.Session) {
+async function handlePurchase(stripe: Stripe, session: Stripe.Checkout.Session) {
   const lineItems = await stripe.checkout.sessions.listLineItems(session.id, {
     expand: ['data.price.product'],
   });
@@ -61,19 +77,44 @@ async function writePurchases(stripe: Stripe, session: Stripe.Checkout.Session) 
     logger.error('home quiz paid without uid', { session: session.id, quizIds });
     return;
   }
+  const email = await getUserEmail(uid);
+  if (!email) {
+    logger.error('home quiz paid by unknown user', { uid, session: session.id, quizIds });
+    return;
+  }
 
-  // set instead of create: stripe can resend the same event,
-  // and a bundle may contain a quiz the user already owns
+  // set instead of create: stripe can resend the same event
   const db = getFirestore();
-  const batch = db.batch();
   for (const quizId of quizIds) {
-    batch.set(db.doc(`purchases/${uid}_${quizId}`), {
+    await db.doc(`purchases/${uid}_${quizId}`).set({
       uid,
+      email,
       quizId,
       purchasedAt: FieldValue.serverTimestamp(),
       stripeSessionId: session.id,
     });
+
+    const googleFileId: string = (await db.doc(`quizzes/${quizId}`).get()).get(
+      'googleFileId',
+    );
+    await driveClient.permissions.create({
+      fileId: googleFileId,
+      sendNotificationEmail: false,
+      supportsAllDrives: true,
+      requestBody: { type: 'user', role: 'reader', emailAddress: email },
+    });
   }
-  await batch.commit();
-  logger.info('purchases written', { uid, quizIds, session: session.id });
+  logger.info('quizzes bought', { uid, email, quizIds, session: session.id });
+}
+
+async function getUserEmail(uid: string): Promise<string | undefined> {
+  try {
+    return (await getAuth().getUser(uid)).email;
+  } catch (error) {
+    const code = (error as { code?: string }).code;
+    if (code === 'auth/user-not-found' || code === 'auth/invalid-uid') {
+      return undefined;
+    }
+    throw error;
+  }
 }

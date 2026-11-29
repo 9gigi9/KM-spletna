@@ -2,18 +2,28 @@
   <p class="text-danger">{{ "myQuizzes.quizError" | translate }}</p>
 } @else {
   @if (loading()) {
-    <div class="d-flex justify-content-center align-items-center h-100">
+    <div class="d-flex justify-content-center align-items-center flex-grow-1">
       <div class="spinner-border" role="status">
         <span class="visually-hidden">Loading...</span>
       </div>
     </div>
   }
-  @if (safeUrl(); as safeUrl) {
+  @if (safeQuizUrl(); as safeQuizUrl) {
     <iframe
-      class="w-100 h-100"
+      class="w-100 flex-grow-1"
       [class.d-none]="loading()"
-      [src]="safeUrl"
+      [src]="safeQuizUrl"
       (load)="loading.set(false)"
     ></iframe>
+  }
+  <!-- firefox blocks the google login inside the iframe until google was
+       opened in a tab once -->
+  @if (isFirefox && quizUrl(); as quizUrl) {
+    <p class="small text-secondary text-center pt-2 mb-0">
+      {{ "myQuizzes.quizNotShowing" | translate }}
+      <a [href]="quizUrl" target="_blank" rel="noopener">{{
+        "myQuizzes.openInNewTab" | translate
+      }}</a>
+    </p>
   }
 }

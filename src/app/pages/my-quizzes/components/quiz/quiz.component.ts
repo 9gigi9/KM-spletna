@@ -1,7 +1,15 @@
-import { Component, computed, inject, input, linkedSignal } from '@angular/core';
+import {
+  Component,
+  computed,
+  inject,
+  input,
+  linkedSignal,
+} from '@angular/core';
 import { rxResource } from '@angular/core/rxjs-interop';
 import { DomSanitizer } from '@angular/platform-browser';
 import { TranslateModule } from '@ngx-translate/core';
+import { AuthService } from '../../../../services/auth.service';
+import { getQuizEmbedUrl } from '../../utils/google-slides';
 import { QuizService } from '../../services/quiz.service';
 
 @Component({
@@ -13,23 +21,37 @@ import { QuizService } from '../../services/quiz.service';
 export class QuizComponent {
   private readonly sanitizer = inject(DomSanitizer);
   private readonly quizService = inject(QuizService);
+  private readonly authService = inject(AuthService);
 
   readonly quizId = input.required<string>();
+  readonly isFirefox = /firefox|fxios/i.test(navigator.userAgent);
 
-  private readonly url = rxResource({
+  private readonly quizGoogleFileId = rxResource({
     params: () => this.quizId(),
-    stream: ({ params: quizId }) => this.quizService.getQuizUrl(quizId),
+    stream: ({ params: quizId }) => this.quizService.getQuizGoogleFileId(quizId),
   });
 
-  readonly safeUrl = computed(() => {
-    const url = this.url.hasValue() ? this.url.value() : null;
+  readonly quizUrl = computed(() => {
+    const googleFileId = this.quizGoogleFileId.hasValue() ? this.quizGoogleFileId.value() : null;
+    if (!googleFileId) {
+      return null;
+    }
+    return getQuizEmbedUrl(
+      googleFileId,
+      this.authService.currentUser()?.email,
+    );
+  });
+  readonly safeQuizUrl = computed(() => {
+    const url = this.quizUrl();
     return url ? this.sanitizer.bypassSecurityTrustResourceUrl(url) : null;
   });
-  // getQuizUrl returns null when the quiz is missing or not bought
+
   readonly error = computed(
-    () => !!this.url.error() || (this.url.hasValue() && !this.url.value()),
+    () =>
+      !!this.quizGoogleFileId.error() ||
+      (this.quizGoogleFileId.hasValue() && !this.quizGoogleFileId.value()),
   );
-  // resets to true when another quiz is selected
+
   readonly loading = linkedSignal({
     source: this.quizId,
     computation: () => true,
