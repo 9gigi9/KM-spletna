@@ -4,6 +4,7 @@ import {
   doc,
   getDoc,
   getDocs,
+  getFirestore,
   query,
   where,
 } from 'firebase/firestore';
@@ -12,7 +13,11 @@ import { FirebaseService } from '../../../services/firebase.service';
 
 @Injectable({ providedIn: 'root' })
 export class QuizService {
-  private readonly firestore = inject(FirebaseService).firestore;
+  // firestore lives here, not in FirebaseService, so it loads only with my-quizzes
+  private readonly firebase = inject(FirebaseService);
+  private readonly firestore = this.firebase.isBrowser
+    ? getFirestore(this.firebase.app)
+    : null;
 
   getPurchasedQuizIds(uid: string): Observable<string[]> {
     if (!this.firestore) {
