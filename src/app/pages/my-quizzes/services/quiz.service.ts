@@ -37,6 +37,12 @@ export class QuizService {
             (purchase) =>
               (purchase['purchasedAt']?.toMillis() ?? 0) > accessStart,
           )
+          // newest first, so the latest purchase opens by default
+          .sort(
+            (a, b) =>
+              (b['purchasedAt']?.toMillis() ?? 0) -
+              (a['purchasedAt']?.toMillis() ?? 0),
+          )
           .map((purchase) => purchase['quizId']),
       ),
     );
