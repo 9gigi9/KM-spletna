@@ -239,6 +239,7 @@
     "loadError": "Kvizov ni bilo mogoče naložiti. Poskusite znova kasneje.",
     "quizError": "Kviza ni bilo mogoče naložiti. Poskusite znova kasneje.",
     "quizNotShowing": "Kviz se ne prikaže?",
-    "openInNewTab": "Odpri ga v novem zavihku"
+    "openInNewTab": "Odpri ga v novem zavihku",
+    "fullscreen": "Celozaslonski prikaz"
   }
 }

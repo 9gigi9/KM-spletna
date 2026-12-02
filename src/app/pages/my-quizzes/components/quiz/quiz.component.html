@@ -9,21 +9,37 @@
     </div>
   }
   @if (safeQuizUrl(); as safeQuizUrl) {
-    <iframe
-      class="w-100 flex-grow-1"
-      [class.d-none]="loading()"
-      [src]="safeQuizUrl"
-      (load)="loading.set(false)"
-    ></iframe>
-  }
-  <!-- browsers that block third-party cookies (firefox, edge, private
-       windows) hide the google login inside the iframe -->
-  @if (quizUrl(); as quizUrl) {
-    <p class="small text-secondary text-center pt-2 mb-0">
-      {{ "myQuizzes.quizNotShowing" | translate }}
-      <a [href]="quizUrl" target="_blank" rel="noopener">{{
-        "myQuizzes.openInNewTab" | translate
-      }}</a>
-    </p>
+    <div class="d-flex h-100 flex-column gap-2">
+      <iframe
+        #quizFrame
+        class="w-100 flex-grow-1"
+        [class.d-none]="loading()"
+        [src]="safeQuizUrl"
+        (load)="loading.set(false)"
+      ></iframe>
+      <div class="row align-items-center small px-2 pt-2">
+        <!-- browsers that block third-party cookies (firefox, edge, private
+           windows) hide the google login inside the iframe -->
+        <div class="col-8 offset-2 text-center text-secondary">
+          {{ "myQuizzes.quizNotShowing" | translate }}
+          <a [href]="quizUrl()" target="_blank" rel="noopener">{{
+            "myQuizzes.openInNewTab" | translate
+          }}</a>
+        </div>
+        @if (canFullscreen && !loading()) {
+          <div class="col-2 text-end">
+            <button
+              type="button"
+              class="btn btn-sm btn-outline-secondary"
+              [title]="'myQuizzes.fullscreen' | translate"
+              [attr.aria-label]="'myQuizzes.fullscreen' | translate"
+              (click)="openFullscreen(quizFrame)"
+            >
+              <i class="bi bi-arrows-fullscreen"></i>
+            </button>
+          </div>
+        }
+      </div>
+    </div>
   }
 }
