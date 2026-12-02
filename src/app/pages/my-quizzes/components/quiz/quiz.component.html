@@ -16,9 +16,9 @@
       (load)="loading.set(false)"
     ></iframe>
   }
-  <!-- firefox blocks the google login inside the iframe until google was
-       opened in a tab once -->
-  @if (isFirefox && quizUrl(); as quizUrl) {
+  <!-- browsers that block third-party cookies (firefox, edge, private
+       windows) hide the google login inside the iframe -->
+  @if (quizUrl(); as quizUrl) {
     <p class="small text-secondary text-center pt-2 mb-0">
       {{ "myQuizzes.quizNotShowing" | translate }}
       <a [href]="quizUrl" target="_blank" rel="noopener">{{

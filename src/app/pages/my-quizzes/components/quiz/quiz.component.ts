@@ -24,7 +24,6 @@ export class QuizComponent {
   private readonly authService = inject(AuthService);
 
   readonly quizId = input.required<string>();
-  readonly isFirefox = /firefox|fxios/i.test(navigator.userAgent);
 
   private readonly quizGoogleFileId = rxResource({
     params: () => this.quizId(),
