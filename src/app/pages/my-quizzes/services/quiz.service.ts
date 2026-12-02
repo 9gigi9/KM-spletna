@@ -10,6 +10,7 @@ import {
 } from 'firebase/firestore';
 import { catchError, from, map, Observable, of } from 'rxjs';
 import { FirebaseService } from '../../../services/firebase.service';
+import { QUIZ_ACCESS_MS } from '../constants/quiz-access';
 
 @Injectable({ providedIn: 'root' })
 export class QuizService {
@@ -27,9 +28,16 @@ export class QuizService {
       collection(this.firestore, 'purchases'),
       where('uid', '==', uid),
     );
+    const accessStart = Date.now() - QUIZ_ACCESS_MS;
     return from(getDocs(purchases)).pipe(
       map((snapshot) =>
-        snapshot.docs.map((purchase) => purchase.data()['quizId']),
+        snapshot.docs
+          .map((purchase) => purchase.data())
+          .filter(
+            (purchase) =>
+              (purchase['purchasedAt']?.toMillis() ?? 0) > accessStart,
+          )
+          .map((purchase) => purchase['quizId']),
       ),
     );
   }
