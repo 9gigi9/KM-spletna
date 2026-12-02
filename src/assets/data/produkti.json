@@ -56,7 +56,9 @@
       { "type": "image", "src": "assets/images/products/gallery/pomlad5.jpg" },
       { "type": "image", "src": "assets/images/products/gallery/pomlad6.jpg" }
     ],
-    "stripeLink": "https://buy.stripe.com/eVq7sE0bqcL8bq252yg362q"
+    "stripeLink": "https://buy.stripe.com/eVq7sE0bqcL8bq252yg362q",
+    "stripeTestLink": "https://buy.stripe.com/test_00wcN7gHKcyEb4P1LL5J606",
+    "bundleSize": 2
   },
   {
     "id": 2,
@@ -87,7 +89,9 @@
       { "type": "image", "src": "assets/images/products/gallery/pomlad5.jpg" },
       { "type": "image", "src": "assets/images/products/gallery/pomlad6.jpg" }
     ],
-    "stripeLink": "https://buy.stripe.com/9B66oA1fu26u8dQ2Uqg362r"
+    "stripeLink": "https://buy.stripe.com/9B66oA1fu26u8dQ2Uqg362r",
+    "stripeTestLink": "https://buy.stripe.com/test_fZu3cxdvycyE6Oz0HH5J607",
+    "bundleSize": 3
   },
   {
     "id": 3,
@@ -118,7 +122,9 @@
       { "type": "image", "src": "assets/images/products/gallery/pomlad5.jpg" },
       { "type": "image", "src": "assets/images/products/gallery/pomlad6.jpg" }
     ],
-    "stripeLink": "https://buy.stripe.com/bJe3co0bqbH4cu67aGg362s"
+    "stripeLink": "https://buy.stripe.com/bJe3co0bqbH4cu67aGg362s",
+    "stripeTestLink": "https://buy.stripe.com/test_28E14p4Z20PWfl5aih5J608",
+    "bundleSize": 4
   },
   {
     "id": 4,
@@ -201,7 +207,9 @@
       { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi3.png" },
       { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi4.png" }
     ],
-    "stripeLink": "https://buy.stripe.com/14A8wI0bqbH4alYdz4g361v"
+    "stripeLink": "https://buy.stripe.com/14A8wI0bqbH4alYdz4g361v",
+    "stripeTestLink": "https://buy.stripe.com/test_14A00l1MQbuAeh1fCB5J602",
+    "quizId": "quiz-film"
   },
 
   {
@@ -229,7 +237,9 @@
       { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
       { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
     ],
-    "stripeLink": "https://buy.stripe.com/3cI7sE7DScL83XA9iOg360n"
+    "stripeLink": "https://buy.stripe.com/3cI7sE7DScL83XA9iOg360n",
+    "stripeTestLink": "https://buy.stripe.com/test_cNiaEZgHKcyEeh1dut5J601",
+    "quizId": "quiz-hp"
   },
 
 
@@ -294,9 +304,9 @@
   },
   {
     "id": 10,
-    "title": "Kviz za doma: quiz-1",
+    "title": "Kviz za doma: Alpha 26",
     "shortDesc": "Testni kviz za doma 1",
-    "price": "29,99",
+    "price": "19,99",
     "onDiscount": false,
     "discountPrice": "",
     "discountPercentage": "",
@@ -308,14 +318,14 @@
       { "type": "image", "src": "assets/images/products/gallery/cardimage/delta.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/test_8x28wO4O94wu9Zkao7eEo01",
-    "homeQuiz": true,
-    "quizId": "quiz-1"
+    "stripeTestLink": "https://buy.stripe.com/test_eVq9AV1MQ9msc8T1LL5J603",
+    "quizId": "quiz-alpha-26"
   },
   {
     "id": 11,
-    "title": "Kviz za doma: quiz-2",
+    "title": "Kviz za doma: Beta 26",
     "shortDesc": "Testni kviz za doma 2",
-    "price": "24,99",
+    "price": "19,99",
     "onDiscount": false,
     "discountPrice": "",
     "discountPercentage": "",
@@ -327,7 +337,26 @@
       { "type": "image", "src": "assets/images/products/gallery/cardimage/ipsilon.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
-    "homeQuiz": true,
-    "quizId": "quiz-2"
+    "stripeTestLink": "https://buy.stripe.com/test_7sYbJ377a9ms3Cnbml5J604",
+    "quizId": "quiz-beta-26"
+  },
+  {
+    "id": 12,
+    "title": "Kviz za doma: Gama 26",
+    "shortDesc": "Testni kviz za doma 3",
+    "price": "19,99",
+    "onDiscount": false,
+    "discountPrice": "",
+    "discountPercentage": "",
+    "imgUrl": "assets/images/products/gallery/cardimage/sigma.jpg",
+    "isDescArray": false,
+    "longDescArray": [],
+    "longDesc": "Opis kviza.",
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/gallery/cardimage/sigma.jpg" }
+    ],
+    "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
+    "stripeTestLink": "https://buy.stripe.com/test_00wbJ32QUbuA0qb2PP5J605",
+    "quizId": "quiz-gama-26"
   }
 ]

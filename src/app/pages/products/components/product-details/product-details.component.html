@@ -70,6 +70,36 @@
           </p>
         }
       }
+
+      @if (product.bundleSize) {
+        <div class="bundle-pick">
+          <h3>
+            {{
+              "store.bundlePick"
+                | translate
+                  : {
+                      selected: selectedQuizIds().length,
+                      count: product.bundleSize,
+                    }
+            }}
+          </h3>
+          @for (quiz of bundleQuizzes(); track quiz.quizId) {
+            @let selected = selectedQuizIds().includes(quiz.quizId!);
+            @let locked =
+              !selected && selectedQuizIds().length >= product.bundleSize;
+            <label class="bundle-option" [class.locked]="locked">
+              <input
+                type="checkbox"
+                [checked]="selected"
+                [disabled]="locked"
+                (change)="toggleSelected(quiz.quizId!)"
+              />
+              <img [src]="quiz.imgUrl" alt="" />
+              <span>{{ quiz.title | translate }}</span>
+            </label>
+          }
+        </div>
+      }
     </div>
 
     <div class="modal-bottom">
@@ -85,7 +115,7 @@
         <span class="price">{{ product.price }} €</span>
       }
 
-      @if (product.homeQuiz && !authService.currentUser()) {
+      @if (homeQuiz && !authService.currentUser()) {
         <div class="d-flex flex-column align-items-end gap-1">
           <span class="login-hint">{{ "store.loginToBuy" | translate }}</span>
           <app-google-login-button
@@ -93,7 +123,11 @@
           />
         </div>
       } @else {
-        <button class="buy-btn" (click)="goToStripeLink()">
+        <button
+          class="buy-btn"
+          [disabled]="!canBuy()"
+          (click)="goToStripeLink()"
+        >
           {{ "store.buy" | translate }}
         </button>
       }

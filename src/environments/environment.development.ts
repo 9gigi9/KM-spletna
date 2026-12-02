@@ -6,3 +6,6 @@ export const firebaseConfig = {
   messagingSenderId: '186243875094',
   appId: '1:186243875094:web:45b86b20a064915140d037',
 };
+
+// ng serve uses stripeTestLink (sandbox) where a product has one
+export const useStripeTestLinks = true;

@@ -13,6 +13,7 @@
   "store": {
     "loginToBuy": "Log in to buy a home quiz.",
     "buy": "Buy",
+    "bundlePick": "Pick the quizzes for your bundle ({{selected}}/{{count}}):",
     "treasureHunt": {
       "title": "Treasure Hunt: The Venetian Secret of Koper",
       "shortDesc": "Follow in the footsteps of a medieval Venetian merchant and uncover the secrets of Koper's streets",

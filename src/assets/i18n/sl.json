@@ -13,6 +13,7 @@
   "store": {
     "loginToBuy": "Za nakup kviza za doma se prijavite.",
     "buy": "Kupi",
+    "bundlePick": "Izberite kvize za paket ({{selected}}/{{count}}):",
     "treasureHunt": {
       "title": "Lov na zaklad: Beneška skrivnost Kopra",
       "shortDesc": "Sprehodite se po sledeh srednjeveškega beneškega trgovca in odkrijte skrivnosti koprskih ulic",

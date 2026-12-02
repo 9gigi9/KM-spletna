@@ -22,6 +22,7 @@ export interface Product {
   longDesc: string;
   gallery: ProductMedia[];
   stripeLink: string;
-  homeQuiz?: boolean;
+  stripeTestLink?: string;
   quizId?: string;
+  bundleSize?: number;
 }

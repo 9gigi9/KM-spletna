@@ -1,7 +1,7 @@
 import { auth, drive } from '@googleapis/drive';
 import { initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
-import { FieldValue, getFirestore } from 'firebase-admin/firestore';
+import { FieldValue, Firestore, getFirestore } from 'firebase-admin/firestore';
 import { logger, setGlobalOptions } from 'firebase-functions';
 import { onRequest } from 'firebase-functions/https';
 import { defineSecret } from 'firebase-functions/params';
@@ -59,32 +59,71 @@ export const stripeWebhook = onRequest(
   },
 );
 
-async function handlePurchase(stripe: Stripe, session: Stripe.Checkout.Session) {
+async function handlePurchase(
+  stripe: Stripe,
+  session: Stripe.Checkout.Session,
+) {
   const lineItems = await stripe.checkout.sessions.listLineItems(session.id, {
     expand: ['data.price.product'],
   });
-  const quizIds = lineItems.data.flatMap((item) => {
-    const product = item.price?.product as Stripe.Product | undefined;
-    const ids = product?.metadata?.['quizIds']?.split(',') ?? [];
-    return ids.map((id) => id.trim()).filter(Boolean);
+  const products = lineItems.data.map(
+    (item) => item.price?.product as Stripe.Product | undefined,
+  );
+  const singleQuizIds = products.flatMap((product) => {
+    const quizId = product?.metadata?.['quizId']?.trim();
+    return quizId ? [quizId] : [];
+  });
+  const bundleSizes = products.flatMap((product) => {
+    const bundleSize = Number(product?.metadata?.['bundleSize']);
+    return bundleSize > 0 ? [bundleSize] : [];
   });
   // other products (treasure hunts, tickets) use the same stripe account
-  if (!quizIds.length) {
+  if (!singleQuizIds.length && !bundleSizes.length) {
     return;
   }
-  const uid = session.client_reference_id;
+
+  // client_reference_id is "<uid>", for bundles "<uid>_<quizId>_<quizId>..."
+  const [uid, ...selectedQuizIds] =
+    session.client_reference_id?.split('_') ?? [];
   if (!uid) {
-    logger.error('home quiz paid without uid', { session: session.id, quizIds });
+    logger.error('home quiz paid without uid', {
+      session: session.id,
+      singleQuizIds,
+    });
     return;
   }
+  const db = getFirestore();
+  if (bundleSizes.length) {
+    const error = await checkBundleSelection(db, selectedQuizIds, bundleSizes);
+    if (error) {
+      logger.error('invalid bundle selection, refund manually', {
+        error,
+        uid,
+        selectedQuizIds,
+        bundleSizes,
+        session: session.id,
+      });
+      return;
+    }
+  }
+  const quizIds = [
+    ...new Set([
+      ...singleQuizIds,
+      ...(bundleSizes.length ? selectedQuizIds : []),
+    ]),
+  ];
+
   const email = await getUserEmail(uid);
   if (!email) {
-    logger.error('home quiz paid by unknown user', { uid, session: session.id, quizIds });
+    logger.error('home quiz paid by unknown user', {
+      uid,
+      session: session.id,
+      quizIds,
+    });
     return;
   }
 
   // set instead of create: stripe can resend the same event
-  const db = getFirestore();
   for (const quizId of quizIds) {
     await db.doc(`purchases/${uid}_${quizId}`).set({
       uid,
@@ -105,6 +144,33 @@ async function handlePurchase(stripe: Stripe, session: Stripe.Checkout.Session) 
     });
   }
   logger.info('quizzes bought', { uid, email, quizIds, session: session.id });
+}
+
+// the selection comes from the browser, so check it against what was paid
+async function checkBundleSelection(
+  db: Firestore,
+  selectedQuizIds: string[],
+  bundleSizes: number[],
+): Promise<string | undefined> {
+  // an empty or odd id would make db.doc throw and stripe retry for days
+  if (selectedQuizIds.some((quizId) => !/^[a-z0-9-]+$/i.test(quizId))) {
+    return 'invalid quiz id';
+  }
+  const expected = bundleSizes.reduce((sum, size) => sum + size, 0);
+  if (selectedQuizIds.length !== expected) {
+    return `selected ${selectedQuizIds.length} quizzes, paid for ${expected}`;
+  }
+  if (new Set(selectedQuizIds).size !== selectedQuizIds.length) {
+    return 'same quiz selected twice';
+  }
+  const quizzes = await db.getAll(
+    ...selectedQuizIds.map((quizId) => db.doc(`quizzes/${quizId}`)),
+  );
+  const missing = quizzes.filter((quiz) => !quiz.get('googleFileId'));
+  if (missing.length) {
+    return `unknown quizzes: ${missing.map((quiz) => quiz.id).join(', ')}`;
+  }
+  return undefined;
 }
 
 async function getUserEmail(uid: string): Promise<string | undefined> {

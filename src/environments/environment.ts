@@ -6,3 +6,6 @@ export const firebaseConfig = {
   messagingSenderId: '982336164994',
   appId: '1:982336164994:web:5529f3bf1330220c89109b',
 };
+
+// production uses the live stripeLink of every product
+export const useStripeTestLinks = false;
