@@ -242,5 +242,14 @@
     "quizNotShowing": "Kviz se ne prikaže?",
     "openInNewTab": "Odpri ga v novem zavihku",
     "fullscreen": "Celozaslonski prikaz"
+  },
+  "inAppBrowser": {
+    "title": "Pomembna informacija 😊",
+    "text1": "Če ste stran odprli preko Instagrama, Facebooka ali TikToka, vam Google prijave ne bo odobril.",
+    "text2": "Za uspešno prijavo z Googlom kopirajte povezavo in jo odprite v vašem privzetem brskalniku (Safari, Chrome ...).",
+    "text3": "Če ste že v privzetem brskalniku, kliknite \"Nadaljuj\".",
+    "continue": "Nadaljuj",
+    "copyLink": "Kopiraj povezavo",
+    "copied": "Povezava kopirana ✓"
   }
 }

@@ -262,5 +262,14 @@
     "quizNotShowing": "Quiz not showing?",
     "openInNewTab": "Open it in a new tab",
     "fullscreen": "Fullscreen"
+  },
+  "inAppBrowser": {
+    "title": "Important information 😊",
+    "text1": "If you opened this page through Instagram, Facebook or TikTok, Google will not approve your sign-in.",
+    "text2": "To sign in with Google, copy the link and open it in your default browser (Safari, Chrome ...).",
+    "text3": "If you are already in your default browser, click \"Continue\".",
+    "continue": "Continue",
+    "copyLink": "Copy link",
+    "copied": "Link copied ✓"
   }
 }

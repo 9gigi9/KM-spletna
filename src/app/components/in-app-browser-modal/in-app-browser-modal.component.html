@@ -1,0 +1,37 @@
+<div class="modal d-block text-black text-start fs-6" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-title">
+          {{ "inAppBrowser.title" | translate }}
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          (click)="closeClick.emit()"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <p>{{ "inAppBrowser.text1" | translate }}</p>
+        <p>{{ "inAppBrowser.text2" | translate }}</p>
+        <p class="mb-0">{{ "inAppBrowser.text3" | translate }}</p>
+      </div>
+      <div class="modal-footer">
+        <button
+          type="button"
+          class="btn btn-outline-dark"
+          (click)="continueClick.emit()"
+        >
+          {{ "inAppBrowser.continue" | translate }}
+        </button>
+        <button type="button" class="btn btn-dark" (click)="copyLink()">
+          {{
+            (copied() ? "inAppBrowser.copied" : "inAppBrowser.copyLink")
+              | translate
+          }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal-backdrop show"></div>
