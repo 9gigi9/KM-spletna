@@ -8,13 +8,14 @@ import {
 import { rxResource } from '@angular/core/rxjs-interop';
 import { DomSanitizer } from '@angular/platform-browser';
 import { TranslateModule } from '@ngx-translate/core';
+import { LoadingComponent } from '../../../../components/loading/loading.component';
 import { AuthService } from '../../../../services/auth.service';
 import { QuizService } from '../../services/quiz.service';
 import { getQuizEmbedUrl } from '../../utils/google-slides';
 
 @Component({
   selector: 'app-quiz',
-  imports: [TranslateModule],
+  imports: [LoadingComponent, TranslateModule],
   templateUrl: './quiz.component.html',
   styleUrl: './quiz.component.css',
 })

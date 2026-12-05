@@ -1,26 +1,14 @@
-import { Component, inject, Input } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { Product } from '../../../../models/product.model';
 import { ProductCardComponent } from '../product-card/product-card.component';
 
-import { Dialog } from '@angular/cdk/dialog';
-import { TranslateModule } from '@ngx-translate/core';
-import { ProductDetailsComponent } from '../product-details/product-details.component';
-
 @Component({
   selector: 'app-products',
-  imports: [ProductCardComponent, TranslateModule],
+  imports: [ProductCardComponent, RouterLink],
   templateUrl: './products.component.html',
   styleUrl: './products.component.css',
 })
 export class ProductsComponent {
-  private readonly dialog = inject(Dialog);
-
-  @Input({ required: true }) products!: Product[];
-
-  openModal(product: Product) {
-    this.dialog.open(ProductDetailsComponent, {
-      data: product,
-      hasBackdrop: true,
-    });
-  }
+  readonly products = input.required<Product[]>();
 }

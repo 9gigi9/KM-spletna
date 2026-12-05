@@ -10,6 +10,7 @@ export interface TextPart {
 }
 
 export interface Product {
+  id: string;
   title: string;
   shortDesc: string;
   price: string;

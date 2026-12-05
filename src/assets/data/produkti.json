@@ -1,34 +1,119 @@
 [
   {
-    "id": 0,
-    "title": "store.quizDelta.title",
-    "shortDesc": "store.quizDelta.shortDesc",
+    "id": "quiz-alpha-26",
+    "title": "Kviz za doma: Alpha 26",
+    "shortDesc": "Testni kviz za doma 1",
+    "price": "19,99",
+    "onDiscount": false,
+    "discountPrice": "",
+    "discountPercentage": "",
+    "imgUrl": "assets/images/products/gallery/cardimage/delta.jpg",
+    "isDescArray": false,
+    "longDescArray": [],
+    "longDesc": "Opis kviza.",
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/gallery/cardimage/delta.jpg" }
+    ],
+    "stripeLink": "https://buy.stripe.com/test_8x28wO4O94wu9Zkao7eEo01",
+    "stripeTestLink": "https://buy.stripe.com/test_eVq9AV1MQ9msc8T1LL5J603",
+    "quizId": "quiz-alpha-26"
+  },
+  {
+    "id": "quiz-beta-26",
+    "title": "Kviz za doma: Beta 26",
+    "shortDesc": "Testni kviz za doma 2",
+    "price": "19,99",
+    "onDiscount": false,
+    "discountPrice": "",
+    "discountPercentage": "",
+    "imgUrl": "assets/images/products/gallery/cardimage/ipsilon.jpg",
+    "isDescArray": false,
+    "longDescArray": [],
+    "longDesc": "Opis kviza.",
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/gallery/cardimage/ipsilon.jpg" }
+    ],
+    "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
+    "stripeTestLink": "https://buy.stripe.com/test_7sYbJ377a9ms3Cnbml5J604",
+    "quizId": "quiz-beta-26"
+  },
+  {
+    "id": "quiz-gama-26",
+    "title": "Kviz za doma: Gama 26",
+    "shortDesc": "Testni kviz za doma 3",
+    "price": "19,99",
+    "onDiscount": false,
+    "discountPrice": "",
+    "discountPercentage": "",
+    "imgUrl": "assets/images/products/gallery/cardimage/sigma.jpg",
+    "isDescArray": false,
+    "longDescArray": [],
+    "longDesc": "Opis kviza.",
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/gallery/cardimage/sigma.jpg" }
+    ],
+    "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
+    "stripeTestLink": "https://buy.stripe.com/test_00wbJ32QUbuA0qb2PP5J605",
+    "quizId": "quiz-gama-26"
+  },
+  {
+    "id": "quiz-film",
+    "title": "store.digitalQuizMovies.title",
+    "shortDesc": "store.digitalQuizMovies.shortDesc",
+    "price": "19,99",
+    "onDiscount": false,
+    "discountPrice": "14,99",
+    "discountPercentage": "25",
+    "imgUrl": "assets/images/products/kviz-doma/movies/filmi1.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part5" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/14A8wI0bqbH4alYdz4g361v",
+    "stripeTestLink": "https://buy.stripe.com/test_14A00l1MQbuAeh1fCB5J602",
+    "quizId": "quiz-film"
+  },
+  {
+    "id": "quiz-hp",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
     "price": "19,99",
     "onDiscount": false,
     "discountPrice": "14,99",
     "discountPercentage":"25",
-    "imgUrl": "assets/images/products/gallery/cardimage/delta.jpg",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
     "isDescArray": true,
     "longDescArray": [
-      { "isBold": false, "newLine": true, "text": "store.quizDelta.longDesc.part1" },
-      { "isBold": false, "newLine": true, "text": "store.quizDelta.longDesc.part2" },
-      { "isBold": false, "newLine": true, "text": "store.quizDelta.longDesc.part3" },
-      { "isBold": false, "newLine": true, "text": "store.quizDelta.longDesc.part4" },
-      { "isBold": false, "newLine": true, "text": "store.quizDelta.longDesc.part5" },
-      { "isBold": false, "newLine": true, "text": "store.quizDelta.longDesc.part6" }
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+
     ],
     "gallery": [
-      { "type": "image", "src": "assets/images/products/gallery/pomlad1.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad2.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad3.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad4.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad5.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad6.jpg" }
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
     ],
-    "stripeLink": "https://buy.stripe.com/8x2fZa6zO3ay2Tw8eKg362n"
+    "stripeLink": "https://buy.stripe.com/3cI7sE7DScL83XA9iOg360n",
+    "stripeTestLink": "https://buy.stripe.com/test_cNiaEZgHKcyEeh1dut5J601",
+    "quizId": "quiz-hp"
   },
   {
-    "id": 1,
+    "id": "bundle-2",
     "title": "store.springBundleTwo.title",
     "shortDesc": "store.springBundleTwo.shortDesc",
     "price": "32,99",
@@ -61,7 +146,7 @@
     "bundleSize": 2
   },
   {
-    "id": 2,
+    "id": "bundle-3",
     "title": "store.springBundleThree.title",
     "shortDesc": "store.springBundleThree.shortDesc",
     "price": "42,99",
@@ -94,7 +179,7 @@
     "bundleSize": 3
   },
   {
-    "id": 3,
+    "id": "bundle-4",
     "title": "store.springBundleFour.title",
     "shortDesc": "store.springBundleFour.shortDesc",
     "price": "49,99",
@@ -127,124 +212,7 @@
     "bundleSize": 4
   },
   {
-    "id": 4,
-    "title": "store.quizIpsilon.title",
-    "shortDesc": "store.quizIpsilon.shortDesc",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "14,99",
-    "discountPercentage": "25",
-    "imgUrl": "assets/images/products/gallery/cardimage/ipsilon.jpg",
-    "isDescArray": true,
-    "longDescArray": [
-      { "isBold": false, "newLine": true, "text": "store.quizIpsilon.longDesc.part1" },
-      { "isBold": false, "newLine": true, "text": "store.quizIpsilon.longDesc.part2" },
-      { "isBold": false, "newLine": true, "text": "store.quizIpsilon.longDesc.part3" },
-      { "isBold": false, "newLine": true, "text": "store.quizIpsilon.longDesc.part4" },
-      { "isBold": false, "newLine": true, "text": "store.quizIpsilon.longDesc.part5" },
-      { "isBold": false, "newLine": true, "text": "store.quizIpsilon.longDesc.part6" }
-    ],
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/gallery/pomlad1.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad2.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad3.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad4.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad5.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad6.jpg" }
-    ],
-    "stripeLink": "https://buy.stripe.com/dRmfZaaQ4cL8bq2cv0g362o"
-  },
-  {
-    "id": 5,
-    "title": "store.quizSigma.title",
-    "shortDesc": "store.quizSigma.shortDesc",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "14,99",
-    "discountPercentage": "25",
-    "imgUrl": "assets/images/products/gallery/cardimage/sigma.jpg",
-    "isDescArray": true,
-    "longDescArray": [
-      { "isBold": false, "newLine": true, "text": "store.quizSigma.longDesc.part1" },
-      { "isBold": false, "newLine": true, "text": "store.quizSigma.longDesc.part2" },
-      { "isBold": false, "newLine": true, "text": "store.quizSigma.longDesc.part3" },
-      { "isBold": false, "newLine": true, "text": "store.quizSigma.longDesc.part4" },
-      { "isBold": false, "newLine": true, "text": "store.quizSigma.longDesc.part5" },
-      { "isBold": false, "newLine": true, "text": "store.quizSigma.longDesc.part6" }
-    ],
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/gallery/pomlad1.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad2.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad3.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad4.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad5.jpg" },
-      { "type": "image", "src": "assets/images/products/gallery/pomlad6.jpg" }
-    ],
-    "stripeLink": "https://buy.stripe.com/8x214g1fu3aycu6fHcg362p"
-  },
-
-
-  {
-    "id": 6,
-    "title": "store.digitalQuizMovies.title",
-    "shortDesc": "store.digitalQuizMovies.shortDesc",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "14,99",
-    "discountPercentage": "25",
-    "imgUrl": "assets/images/products/kviz-doma/movies/filmi1.png",
-    "isDescArray": true,
-    "longDescArray": [
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part1" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part2" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part3" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part4" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part5" }
-    ],
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi1.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi2.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi3.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi4.png" }
-    ],
-    "stripeLink": "https://buy.stripe.com/14A8wI0bqbH4alYdz4g361v",
-    "stripeTestLink": "https://buy.stripe.com/test_14A00l1MQbuAeh1fCB5J602",
-    "quizId": "quiz-film"
-  },
-
-  {
-    "id": 7,
-    "title": "store.digitalQuizHP.title",
-    "shortDesc": "store.digitalQuizHP.shortDesc",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "14,99",
-    "discountPercentage":"25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
-    "isDescArray": true,
-    "longDescArray": [
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
-
-    ],
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
-    ],
-    "stripeLink": "https://buy.stripe.com/3cI7sE7DScL83XA9iOg360n",
-    "stripeTestLink": "https://buy.stripe.com/test_cNiaEZgHKcyEeh1dut5J601",
-    "quizId": "quiz-hp"
-  },
-
-
-  {
-    "id": 8,
+    "id": "voucher",
     "title": "store.voucher.title",
     "shortDesc": "store.voucher.shortDesc",
     "price": "23,99",
@@ -270,7 +238,7 @@
     "stripeLink": "https://buy.stripe.com/6oU00cgao6mK3XA2Uqg3604"
   },
   {
-    "id": 9,
+    "id": "treasure-hunt",
     "title": "store.treasureHunt.title",
     "shortDesc": "store.treasureHunt.shortDesc",
     "price": "34,90",
@@ -301,62 +269,5 @@
       { "type": "image", "src": "assets/images/products/lov-na-zaklad/lovulica.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/fZu00lfDGgOU1ufbml5J60c"
-  },
-  {
-    "id": 10,
-    "title": "Kviz za doma: Alpha 26",
-    "shortDesc": "Testni kviz za doma 1",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "",
-    "discountPercentage": "",
-    "imgUrl": "assets/images/products/gallery/cardimage/delta.jpg",
-    "isDescArray": false,
-    "longDescArray": [],
-    "longDesc": "Opis kviza.",
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/gallery/cardimage/delta.jpg" }
-    ],
-    "stripeLink": "https://buy.stripe.com/test_8x28wO4O94wu9Zkao7eEo01",
-    "stripeTestLink": "https://buy.stripe.com/test_eVq9AV1MQ9msc8T1LL5J603",
-    "quizId": "quiz-alpha-26"
-  },
-  {
-    "id": 11,
-    "title": "Kviz za doma: Beta 26",
-    "shortDesc": "Testni kviz za doma 2",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "",
-    "discountPercentage": "",
-    "imgUrl": "assets/images/products/gallery/cardimage/ipsilon.jpg",
-    "isDescArray": false,
-    "longDescArray": [],
-    "longDesc": "Opis kviza.",
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/gallery/cardimage/ipsilon.jpg" }
-    ],
-    "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
-    "stripeTestLink": "https://buy.stripe.com/test_7sYbJ377a9ms3Cnbml5J604",
-    "quizId": "quiz-beta-26"
-  },
-  {
-    "id": 12,
-    "title": "Kviz za doma: Gama 26",
-    "shortDesc": "Testni kviz za doma 3",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "",
-    "discountPercentage": "",
-    "imgUrl": "assets/images/products/gallery/cardimage/sigma.jpg",
-    "isDescArray": false,
-    "longDescArray": [],
-    "longDesc": "Opis kviza.",
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/gallery/cardimage/sigma.jpg" }
-    ],
-    "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
-    "stripeTestLink": "https://buy.stripe.com/test_00wbJ32QUbuA0qb2PP5J605",
-    "quizId": "quiz-gama-26"
   }
 ]

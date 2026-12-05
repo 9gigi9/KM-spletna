@@ -1,0 +1,38 @@
+<div id="carouselId" class="carousel slide">
+  <div class="carousel-inner h-100">
+    @for (media of gallery(); track media; let first = $first) {
+      <div class="carousel-item h-100" [class.active]="first">
+        @if (media.type === "image") {
+          <img
+            [src]="media.src"
+            class="h-100 w-100 object-fit-contain"
+            alt="Product image"
+          />
+        } @else if (media.type === "video") {
+          <video
+            [src]="media.src"
+            controls
+            preload="metadata"
+            class="h-100 w-100 object-fit-contain"
+          ></video>
+        }
+      </div>
+    }
+  </div>
+  <button
+    class="carousel-control-prev"
+    type="button"
+    data-bs-target="#carouselId"
+    data-bs-slide="prev"
+  >
+    <i class="bi bi-chevron-left carousel-arrow" aria-hidden="true"></i>
+  </button>
+  <button
+    class="carousel-control-next"
+    type="button"
+    data-bs-target="#carouselId"
+    data-bs-slide="next"
+  >
+    <i class="bi bi-chevron-right carousel-arrow" aria-hidden="true"></i>
+  </button>
+</div>

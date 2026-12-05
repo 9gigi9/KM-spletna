@@ -6,7 +6,7 @@
   min-height: calc(
     80vh - 60px
   ); /* Adjust 60px to match the height of your header */
-  padding: 15vh;
+  padding: 8vh 5vw;
   justify-content: center;
   align-self: stretch; /* po višini, če je vertikalni flex */
   gap: 4vw;
@@ -14,6 +14,6 @@
 
 @media (max-width: 768px) {
   .store-container {
-    padding: 5vh;
+    padding: 4vh 5vw;
   }
 }

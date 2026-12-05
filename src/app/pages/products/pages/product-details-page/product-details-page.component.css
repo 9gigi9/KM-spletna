@@ -1,0 +1,4 @@
+.background {
+  background-color: #faf8f6;
+  min-height: calc(80vh - 60px);
+}

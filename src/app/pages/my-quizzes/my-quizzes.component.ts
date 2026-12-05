@@ -4,6 +4,7 @@ import { RouterLink } from '@angular/router';
 import { TranslateModule } from '@ngx-translate/core';
 import { of } from 'rxjs';
 import { GoogleLoginButtonComponent } from '../../components/google-login-button/google-login-button.component';
+import { LoadingComponent } from '../../components/loading/loading.component';
 import { AuthService } from '../../services/auth.service';
 import { ProductService } from '../products/services/product.service';
 import { QuizComponent } from './components/quiz/quiz.component';
@@ -12,13 +13,15 @@ import { QuizService } from './services/quiz.service';
 @Component({
   selector: 'app-my-quizzes',
   imports: [
+    LoadingComponent,
     GoogleLoginButtonComponent,
     QuizComponent,
     RouterLink,
     TranslateModule,
   ],
   templateUrl: './my-quizzes.component.html',
-  styleUrl: './my-quizzes.component.css',})
+  styleUrl: './my-quizzes.component.css',
+})
 export class MyQuizzesComponent {
   private readonly quizService = inject(QuizService);
   private readonly products = toSignal(inject(ProductService).products$);
