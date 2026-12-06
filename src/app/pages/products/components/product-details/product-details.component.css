@@ -1,7 +1,10 @@
 :host {
   display: block;
-  font-size: 20px;
   text-align: justify;
+}
+
+.description {
+  font-size: 20px;
 }
 
 h2 {
@@ -47,7 +50,7 @@ h2 {
 }
 
 @media (max-width: 768px) {
-  :host {
+  .description {
     font-size: 18px;
   }
 
@@ -62,7 +65,6 @@ h2 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 25px;
   padding-top: 1rem;
   border-top: 1px solid #ded9d3;
   flex-shrink: 0;
@@ -100,4 +102,3 @@ h2 {
   font-size: 15px;
   color: #555;
 }
-

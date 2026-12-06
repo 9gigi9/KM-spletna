@@ -16,20 +16,30 @@
                   }
           }}
         </h3>
-        @for (quiz of bundleQuizzes(); track quiz.quizId) {
-          @let selected = selectedQuizIds().includes(quiz.quizId!);
-          @let locked =
-            !selected && selectedQuizIds().length >= bundleSize;
-          <label class="bundle-option" [class.locked]="locked">
-            <input
-              type="checkbox"
-              [checked]="selected"
-              [disabled]="locked"
-              (change)="toggleSelected(quiz.quizId!)"
-            />
-            <img [src]="quiz.imgUrl" alt="" />
-            <span>{{ quiz.title | translate }}</span>
-          </label>
+        @if (loadingOwnedQuizzes()) {
+          <app-loading />
+        } @else {
+          @for (quiz of bundleQuizzes(); track quiz.quizId) {
+            @let selected = selectedQuizIds().includes(quiz.quizId!);
+            @let owned = ownedQuizIds.value().includes(quiz.quizId!);
+            @let locked =
+              owned || (!selected && selectedQuizIds().length >= bundleSize);
+            <label class="bundle-option" [class.locked]="locked">
+              <input
+                type="checkbox"
+                [checked]="selected"
+                [disabled]="locked"
+                (change)="toggleSelected(quiz.quizId!)"
+              />
+              <img [src]="quiz.imgUrl" alt="" />
+              <span>{{ quiz.title | translate }}</span>
+              @if (owned) {
+                <span class="badge text-bg-secondary">
+                  {{ "store.alreadyOwned" | translate }}
+                </span>
+              }
+            </label>
+          }
         }
       </div>
     }
@@ -46,13 +56,24 @@
         <span class="price">{{ product().price }} €</span>
       }
 
-      @if (homeQuiz() && !authService.currentUser()) {
+      @if (loadingOwnedQuizzes()) {
+        <div class="spinner-border" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      } @else if (homeQuiz() && !authService.currentUser()) {
         <div class="d-flex flex-column align-items-end gap-1">
           <span class="login-hint">{{ "store.loginToBuy" | translate }}</span>
           <app-google-login-button
             (loginClick)="authService.signInWithGoogle()"
           />
         </div>
+      } @else if (ownedQuizIds.value().includes(product().quizId!)) {
+        <a
+          class="main-button"
+          routerLink="/my-quizzes"
+          [queryParams]="{ quiz: product().quizId }"
+          >{{ "store.goToQuiz" | translate }}</a
+        >
       } @else {
         <button
           class="main-button"
@@ -63,7 +84,7 @@
         </button>
       }
     </div>
-    <div>
+    <div class="description">
       @if (product().isDescArray) {
         @for (textPart of product().longDescArray; track textPart) {
           <span>

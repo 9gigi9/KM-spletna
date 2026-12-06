@@ -1,33 +1,76 @@
-import { Component, computed, inject, input, signal } from '@angular/core';
-import { toSignal } from '@angular/core/rxjs-interop';
+import {
+  Component,
+  computed,
+  inject,
+  input,
+  linkedSignal,
+} from '@angular/core';
+import { rxResource, toSignal } from '@angular/core/rxjs-interop';
+import { RouterLink } from '@angular/router';
 import { TranslateModule } from '@ngx-translate/core';
+import { catchError, of } from 'rxjs';
 import { GoogleLoginButtonComponent } from '../../../../components/google-login-button/google-login-button.component';
+import { LoadingComponent } from '../../../../components/loading/loading.component';
 import { Product } from '../../../../models/product.model';
 import { AuthService } from '../../../../services/auth.service';
+import { QuizService } from '../../../my-quizzes/services/quiz.service';
 import { ProductService } from '../../services/product.service';
 import { CarouselComponent } from '../carousel/carousel.component';
 
 @Component({
   selector: 'app-product-details',
-  imports: [CarouselComponent, GoogleLoginButtonComponent, TranslateModule],
+  imports: [
+    CarouselComponent,
+    GoogleLoginButtonComponent,
+    LoadingComponent,
+    RouterLink,
+    TranslateModule,
+  ],
   templateUrl: './product-details.component.html',
   styleUrl: './product-details.component.css',
 })
 export class ProductDetailsComponent {
+  readonly authService = inject(AuthService);
+  readonly productService = inject(ProductService);
+  private readonly quizService = inject(QuizService);
+
   readonly product = input.required<Product>();
 
-  readonly authService = inject(AuthService);
-  private readonly products = toSignal(inject(ProductService).products$);
-
-  // home quizzes need login, the webhook grants them to the buyer's account
+  private readonly products = toSignal(this.productService.products$);
   readonly homeQuiz = computed(
     () => !!(this.product().quizId || this.product().bundleSize),
   );
-
   readonly bundleQuizzes = computed(
     () => this.products()?.filter((product) => product.quizId) ?? [],
   );
-  readonly selectedQuizIds = signal<string[]>([]);
+
+  readonly ownedQuizIds = rxResource({
+    params: () =>
+      this.homeQuiz()
+        ? (this.authService.currentUser() ?? undefined)
+        : undefined,
+    stream: ({ params: user }) =>
+      this.quizService
+        .getPurchasedQuizIds(user.uid)
+        .pipe(catchError(() => of<string[]>([]))),
+    defaultValue: [],
+  });
+
+  readonly loadingOwnedQuizzes = computed(
+    () =>
+      this.homeQuiz() &&
+      (this.authService.currentUser() === undefined ||
+        this.ownedQuizIds.isLoading()),
+  );
+
+  // quizzes bought meanwhile (e.g. this bundle, paid in another tab) are
+  // unchecked, so the same quizzes can't be bought twice
+  readonly selectedQuizIds = linkedSignal<string[], string[]>({
+    source: this.ownedQuizIds.value,
+    computation: (ownedQuizIds, previous) =>
+      (previous?.value ?? []).filter((id) => !ownedQuizIds.includes(id)),
+  });
+
   readonly canBuy = computed(
     () =>
       !this.product().bundleSize ||

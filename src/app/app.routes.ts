@@ -7,7 +7,6 @@ import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { EventDetailsComponent } from './pages/event-tickets/pages/event-details/event-details.component';
 import { TicketsStoreComponent } from './pages/event-tickets/pages/tickets-store/tickets-store.component';
 import { HireUsComponent } from './pages/hire-us/hire-us.component';
-import { ProductDetailsPageComponent } from './pages/products/pages/product-details-page/product-details-page.component';
 import { ProductsPageComponent } from './pages/products/pages/products-page/products-page.component';
 import { SpecialProductsPageComponent } from './pages/products/pages/special-products-page/special-products-page.component';
 
@@ -21,8 +20,21 @@ export const routes: Routes = [
   { path: 'store', component: ProductsPageComponent },
   // store/special must come before store/:id, otherwise "special" is read as an id
   { path: 'store/special', component: SpecialProductsPageComponent },
-  { path: 'store/special/:id', component: ProductDetailsPageComponent },
-  { path: 'store/:id', component: ProductDetailsPageComponent },
+  // product details are lazy because they pull in firestore (owned quizzes)
+  {
+    path: 'store/special/:id',
+    loadComponent: () =>
+      import('./pages/products/pages/product-details-page/product-details-page.component').then(
+        (m) => m.ProductDetailsPageComponent,
+      ),
+  },
+  {
+    path: 'store/:id',
+    loadComponent: () =>
+      import('./pages/products/pages/product-details-page/product-details-page.component').then(
+        (m) => m.ProductDetailsPageComponent,
+      ),
+  },
   {
     path: 'my-quizzes',
     // lazy because it pulls in firestore

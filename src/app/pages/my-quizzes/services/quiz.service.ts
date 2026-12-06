@@ -3,9 +3,10 @@ import {
   collection,
   doc,
   getDoc,
-  getDocs,
   getFirestore,
+  onSnapshot,
   query,
+  QuerySnapshot,
   where,
 } from 'firebase/firestore';
 import { catchError, from, map, Observable, of } from 'rxjs';
@@ -20,6 +21,7 @@ export class QuizService {
     ? getFirestore(this.firebase.app)
     : null;
 
+  // live, so new purchases from the stripe webhook show up without a reload
   getPurchasedQuizIds(uid: string): Observable<string[]> {
     if (!this.firestore) {
       return of([]);
@@ -29,21 +31,20 @@ export class QuizService {
       where('uid', '==', uid),
     );
     const accessStart = Date.now() - QUIZ_ACCESS_MS;
-    return from(getDocs(purchases)).pipe(
+
+    return new Observable<QuerySnapshot>((subscriber) =>
+      onSnapshot(purchases, subscriber),
+    ).pipe(
       map((snapshot) =>
         snapshot.docs
-          .map((purchase) => purchase.data())
-          .filter(
-            (purchase) =>
-              (purchase['purchasedAt']?.toMillis() ?? 0) > accessStart,
-          )
+          .map((purchase) => ({
+            quizId: purchase.get('quizId'),
+            purchasedAt: purchase.get('purchasedAt').toMillis(),
+          }))
+          .filter((purchase) => purchase.purchasedAt > accessStart)
           // newest first, so the latest purchase opens by default
-          .sort(
-            (a, b) =>
-              (b['purchasedAt']?.toMillis() ?? 0) -
-              (a['purchasedAt']?.toMillis() ?? 0),
-          )
-          .map((purchase) => purchase['quizId']),
+          .sort((a, b) => b.purchasedAt - a.purchasedAt)
+          .map((purchase) => purchase.quizId),
       ),
     );
   }
