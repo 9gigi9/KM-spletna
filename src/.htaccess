@@ -1,0 +1,21 @@
+# Angular static build (outputMode: "static").
+# Prerendered pages have their own <route>/index.html; every other route
+# (/my-quizzes, /store/:id, /tickets-store/:id, ...) is rendered in the
+# browser from index.csr.html.
+DirectoryIndex index.html index.csr.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Redirect homepage to /about-us
+  RewriteRule ^$ /about-us [R=301,L]
+
+  # Če datoteka ali mapa obstaja, jo postrezi
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Vse ostalo pošlji na index.csr.html
+  RewriteRule ^ index.csr.html [L]
+</IfModule>
