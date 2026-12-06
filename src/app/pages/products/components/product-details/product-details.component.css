@@ -101,22 +101,3 @@ h2 {
   color: #555;
 }
 
-.buy-btn {
-  background: #fcbf49;
-  border: none;
-  padding: 0.5rem 1.5rem;
-  font-family: sans-serif;
-  font-size: 20px;
-  font-weight: bold;
-  cursor: pointer;
-  border-radius: 6px;
-  color: black !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.buy-btn:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
