@@ -4,8 +4,8 @@
   height: 100%;
 }
 
-/* keeps the iframe at the slide's 16:9 ratio so google adds no black bars
-   and the fullscreen button sits exactly in the slide's corner */
+/* the hint row stays at the bottom and the slide takes the height above it,
+   as wide as 16:9 allows */
 .slide-area {
   container-type: size;
   min-height: 0;
@@ -13,5 +13,13 @@
 
 .slide-frame {
   width: min(100cqw, 100cqh * 16 / 9);
-  aspect-ratio: 16 / 9;
+}
+
+/* Hacky solution da je kviz 100% v iframe-u
+  google's embed draws a thin black line on the left, right and bottom edge
+   of the slide; the iframe overflows the frame by 2px there so it's cut off */
+.slide-frame iframe {
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% + 2px);
 }
