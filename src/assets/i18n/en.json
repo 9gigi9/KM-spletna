@@ -269,6 +269,7 @@
     "text2": "To sign in with Google, copy the link and open it in your default browser (Safari, Chrome ...).",
     "text3": "If you are already in your default browser, click \"Continue\".",
     "continue": "Continue",
+    "openInSafari": "Open in Safari",
     "copyLink": "Copy link",
     "copied": "Link copied ✓"
   }

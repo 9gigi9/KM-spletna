@@ -249,6 +249,7 @@
     "text2": "Za uspešno prijavo z Googlom kopirajte povezavo in jo odprite v vašem privzetem brskalniku (Safari, Chrome ...).",
     "text3": "Če ste že v privzetem brskalniku, kliknite \"Nadaljuj\".",
     "continue": "Nadaljuj",
+    "openInSafari": "Odpri v Safariju",
     "copyLink": "Kopiraj povezavo",
     "copied": "Povezava kopirana ✓"
   }

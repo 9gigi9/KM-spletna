@@ -24,6 +24,11 @@
         >
           {{ "inAppBrowser.continue" | translate }}
         </button>
+        @if (isIos) {
+          <button type="button" class="btn btn-dark" (click)="openInSafari()">
+            {{ "inAppBrowser.openInSafari" | translate }}
+          </button>
+        }
         <button type="button" class="btn btn-dark" (click)="copyLink()">
           {{
             (copied() ? "inAppBrowser.copied" : "inAppBrowser.copyLink")
