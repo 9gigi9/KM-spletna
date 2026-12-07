@@ -9,10 +9,9 @@
             <app-loading />
           </div>
         }
-        <!-- the hint row is already shown while the slides load, so there's
-           a way out if the iframe hangs -->
         <div
-          class="slide-frame position-relative m-auto"
+          #slideFrame
+          class="slide-frame position-relative m-auto d-flex align-items-center justify-content-center"
           [class.d-none]="loading()"
         >
           <div class="ratio ratio-16x9 overflow-hidden bg-white">
@@ -29,16 +28,14 @@
               class="btn btn-sm bg-dark bg-opacity-50 text-white border border-light border-opacity-50 position-absolute bottom-0 end-0 m-2"
               [title]="'myQuizzes.fullscreen' | translate"
               [attr.aria-label]="'myQuizzes.fullscreen' | translate"
-              (click)="openFullscreen(quizFrame)"
+              (click)="toggleFullscreen(slideFrame, quizFrame)"
             >
-              <i class="bi bi-arrows-fullscreen"></i>
+              <i class="bi bi-arrows-fullscreen enter-icon"></i>
+              <i class="bi bi-fullscreen-exit exit-icon"></i>
             </button>
           }
         </div>
       </div>
-      <!-- browsers that block third-party cookies (firefox, edge, private
-         windows) hide the google login inside the iframe, and the page can't
-         detect it, so this hint is always shown and made hard to miss -->
       <div class="d-flex align-items-center justify-content-center">
         <div class="d-flex flex-wrap align-items-center gap-3 fw-bold fs-4">
           {{ "myQuizzes.quizNotShowing" | translate }}

@@ -58,9 +58,13 @@ export class QuizComponent {
     computation: () => true,
   });
 
-  openFullscreen(frame: HTMLIFrameElement): void {
-    frame.requestFullscreen();
+  toggleFullscreen(slideFrame: HTMLElement, quizFrame: HTMLIFrameElement) {
+    if (document.fullscreenElement) {
+      document.exitFullscreen();
+      return;
+    }
+    slideFrame.requestFullscreen();
     // so arrow keys move the slides right away
-    frame.focus();
+    quizFrame.focus();
   }
 }

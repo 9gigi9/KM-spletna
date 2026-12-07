@@ -15,6 +15,15 @@
   width: min(100cqw, 100cqh * 16 / 9);
 }
 
+.slide-frame:fullscreen .ratio {
+  width: min(100vw, 100vh * 16 / 9);
+}
+
+.slide-frame:fullscreen .enter-icon,
+.slide-frame:not(:fullscreen) .exit-icon {
+  display: none;
+}
+
 /* Hacky solution da je kviz 100% v iframe-u
   google's embed draws a thin black line on the left, right and bottom edge
    of the slide; the iframe overflows the frame by 2px there so it's cut off */
