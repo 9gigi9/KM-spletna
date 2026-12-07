@@ -3,7 +3,8 @@ import { TranslateModule } from '@ngx-translate/core';
 import { InAppBrowserModalComponent } from '../in-app-browser-modal/in-app-browser-modal.component';
 
 // Google blocks sign-in inside the Instagram, Facebook and TikTok in-app browsers
-const IN_APP_BROWSER = /Instagram|FBAN|FBAV|FB_IAB|TikTok|musical_ly|BytedanceWebview/i;
+const IN_APP_BROWSER =
+  /Instagram|FBAN|FBAV|FB_IAB|TikTok|musical_ly|BytedanceWebview/i;
 
 @Component({
   selector: 'app-google-login-button',
@@ -29,10 +30,5 @@ export class GoogleLoginButtonComponent {
     }
     // iOS can't leave the in-app browser, and on Android the modal stays as a fallback
     this.showInAppBrowserModal.set(true);
-  }
-
-  continueAnyway() {
-    this.showInAppBrowserModal.set(false);
-    this.loginClick.emit();
   }
 }

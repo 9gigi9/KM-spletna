@@ -246,11 +246,8 @@
     "fullscreen": "Celozaslonski prikaz"
   },
   "inAppBrowser": {
-    "title": "Pomembna informacija 😊",
-    "text1": "Če ste stran odprli preko Instagrama, Facebooka ali TikToka, vam Google prijave ne bo odobril.",
-    "text2": "Za uspešno prijavo z Googlom kopirajte povezavo in jo odprite v vašem privzetem brskalniku (Safari, Chrome ...).",
-    "text3": "Če ste že v privzetem brskalniku, kliknite \"Nadaljuj\".",
-    "continue": "Nadaljuj",
+    "title": "Pomembna informacija 👇",
+    "text": "Če ste stran odprli preko Instagrama, Facebooka ali TikToka, vam Google prijave ne bo odobril.\n\nZa uspešno prijavo z Googlom kopirajte povezavo s klikom na spodnji gumb \"Kopiraj povezavo\" in jo odprite v vašem privzetem brskalniku (Safari, Chrome ...).",
     "openInSafari": "Odpri v Safariju",
     "copyLink": "Kopiraj povezavo",
     "copied": "Povezava kopirana ✓"

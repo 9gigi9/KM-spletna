@@ -266,11 +266,8 @@
     "fullscreen": "Fullscreen"
   },
   "inAppBrowser": {
-    "title": "Important information 😊",
-    "text1": "If you opened this page through Instagram, Facebook or TikTok, Google will not approve your sign-in.",
-    "text2": "To sign in with Google, copy the link and open it in your default browser (Safari, Chrome ...).",
-    "text3": "If you are already in your default browser, click \"Continue\".",
-    "continue": "Continue",
+    "title": "Important information 👇",
+    "text": "If you opened this page through Instagram, Facebook or TikTok, Google will not approve your sign-in.\n\nTo sign in with Google, copy the link by clicking the \"Copy link\" button below and open it in your default browser (Safari, Chrome ...).",
     "openInSafari": "Open in Safari",
     "copyLink": "Copy link",
     "copied": "Link copied ✓"

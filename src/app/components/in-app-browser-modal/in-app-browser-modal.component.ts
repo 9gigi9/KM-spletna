@@ -9,7 +9,6 @@ import { TranslateModule } from '@ngx-translate/core';
 })
 export class InAppBrowserModalComponent {
   readonly closeClick = output();
-  readonly continueClick = output();
 
   readonly copied = signal(false);
   readonly isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent);

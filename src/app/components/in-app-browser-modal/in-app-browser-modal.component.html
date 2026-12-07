@@ -12,24 +12,23 @@
         ></button>
       </div>
       <div class="modal-body">
-        <p>{{ "inAppBrowser.text1" | translate }}</p>
-        <p>{{ "inAppBrowser.text2" | translate }}</p>
-        <p class="mb-0">{{ "inAppBrowser.text3" | translate }}</p>
+        <p class="mb-0" [innerText]="'inAppBrowser.text' | translate"></p>
       </div>
-      <div class="modal-footer">
-        <button
-          type="button"
-          class="btn btn-outline-dark"
-          (click)="continueClick.emit()"
-        >
-          {{ "inAppBrowser.continue" | translate }}
-        </button>
+      <div class="modal-footer flex-nowrap">
         @if (isIos) {
-          <button type="button" class="btn btn-dark" (click)="openInSafari()">
+          <button
+            type="button"
+            class="btn btn-dark font-title flex-fill"
+            (click)="openInSafari()"
+          >
             {{ "inAppBrowser.openInSafari" | translate }}
           </button>
         }
-        <button type="button" class="btn btn-dark" (click)="copyLink()">
+        <button
+          type="button"
+          class="main-button fs-6 flex-fill"
+          (click)="copyLink()"
+        >
           {{
             (copied() ? "inAppBrowser.copied" : "inAppBrowser.copyLink")
               | translate

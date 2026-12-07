@@ -6,8 +6,5 @@
 </button>
 
 @if (showInAppBrowserModal()) {
-  <app-in-app-browser-modal
-    (closeClick)="showInAppBrowserModal.set(false)"
-    (continueClick)="continueAnyway()"
-  />
+  <app-in-app-browser-modal (closeClick)="showInAppBrowserModal.set(false)" />
 }
