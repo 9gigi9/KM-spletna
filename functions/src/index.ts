@@ -40,10 +40,7 @@ export const stripeWebhook = onRequest(
       return;
     }
 
-    if (
-      event.type === 'checkout.session.completed' ||
-      event.type === 'checkout.session.async_payment_succeeded'
-    ) {
+    if (event.type === 'checkout.session.completed') {
       const session = event.data.object;
       if (session.payment_status === 'paid') {
         try {
