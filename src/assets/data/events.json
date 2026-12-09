@@ -1,57 +1,131 @@
 [
+
   {
-    "id": "HP-25-8-26",
-    "title": "HARRY POTTER tematski kviz v kino dvorani Kina Bežigrad - ŠE POLOVICA MEST",
-    "date": "Torek, 25. 8. 2026",
-    "time": "19:00",
-    "location": "Kino Bežigrad (Linhartova cesta 11, 1000 Ljubljana)",
+    "id": "Taylor-13-12-26",
+    "title": "TAYLOR SWIFT night v kino dvorani Kina Bežigrad",
+    "date": "Nedelja, 13. 12. 2026",
+    "time": "18:00",
+    "location": "Kino Bežigrad",
     "groupLimit": "4",
     "price": "30,00",
-    "imgUrl": "assets/images/tickets/HP-dvorana.png",
+    "imgUrl": "assets/images/tickets/taylor-dvorana.png",
     "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Vabljeni na tematski kviz o legendarnem svetu Harryja Potterja! 🪄" },
-      { "isBold": false, "newLine": true, "text": "Zberi svoje prijatelje in se nam pridruži na edinstvenem kvizu na velikem platnu Kina Bežigrad! 😍🍿 " },
-      { "isBold": false, "newLine": true, "text": "Čaka vas večer čarobnih vprašanj, ikoničnih prizorov iz filmov in dobre družbe v ambientu kino dvorane. S svojo ekipo boste lahko dokazali, kdo je pravi Potterhead! 🪄⭐️" },
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalne skupine prejmejo nagrade! 🍬🎲" },
-      { "isBold": true, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-    { "isBold": false, "newLine": true, "text": "Če parkirate v garažni hiši Bežigrajski dvor, vam v kinu validirajo 3 ure brezplačnega parkiranja." },
-      { "isBold": false, "newLine": true, "text": " Accio vstopnice! 🎟️ Se vidimo na posebnem doživetju v Kinu Bežigrad! 📽️" },
+      { "isBold": true, "newLine": true, "text": "It’s been a long time coming … Taylor Swift kviz!" },
+      { "isBold": false, "newLine": true, "text": "Swifties, praznujmo Taylorin rojstni dan skupaj! V nedeljo, 13. decembra, se dobimo v Kinu Bežigrad na večeru, posvečenem ✨ Taylor Swift ✨" },
+      { "isBold": true, "newLine": true, "text": "Ob 18.00:" },
+      { "isBold": false, "newLine": true, "text": "Začnemo z druženjem in izmenjavo zapestnic prijateljstva v lokalu Kina Bežigrad. 💄" },
+      { "isBold": true, "newLine": true, "text": "Ob 19.00:" },
+      { "isBold": false, "newLine": true, "text": "V kino dvorani začne kviz, na katerem bomo preizkusili vaše znanje o Taylorinih pesmih, videospotih, ikoničnih trenutkih, nepozabnih oblekah in drugem iz njenega sveta. Čas je, da se pokaže, kdo je pravi »Mastermind«! 🎸" },
+      { "isBold": false, "newLine": true, "text": "Seveda ne bo manjkalo glasbe in plesa, saj ko zaigra »Shake It Off«, sedenje ni opcija! Tisti najbolj »Fearless« pa bodo lahko stopili kar pred mikrofon in pokazali svoj talent. 🎤🎶" },
+      { "isBold": true, "newLine": true, "text": "Dress code: Tvoja era! 💚💛💜❤️🩵🖤🩷🩶🤎💙🤍🧡" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane. Število mest je omejeno, zato si pravočasno zagotovite vstopnico." },
+      { "isBold": false, "newLine": true, "text": "Zmagovalne skupine prejmejo nagrade! Posebno nagrado podelimo tudi za najboljši outfit, zato se potrudite in nam pokažite svoj »Style« 😉👗" },
+      { "isBold": false, "newLine": true, "text": "Pridite na druženje, morda boste domov odnesli novo »Timeless« prijateljstvo. 💖" },
+      { "isBold": true, "newLine": true, "text": "To bo dogodek, ki ga nočeš zamuditi, tako da ali si »... Ready for It?« Se vidimo v Kinu Bežigrad! ✨" },
       { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
     ],
-      "stripeLink": "https://buy.stripe.com/28EaEQbU83aybq28eKg363i"
+    "stripeLink": "https://buy.stripe.com/9B68wI6zO12q9hU3Yug3643"
   },
 
-    {
-    "id": "NewCastle-13-8-26",
-    "title": "Splošni pub kviz v New Castlu v Ljubljani - RAZPRODANO, PIŠI, ČE LAHKO ODPREMO DODATNO MESTO",
-    "date": "Četrtek, 13. 8. 2026",
+  {
+    "id": "Hangar-9-12-26",
+    "title": "Splošni pub kviz v Hangar baru v Izoli - RAZPRODANO",
+    "date": "Sreda, 9. 12. 2026",
+    "time": "19:00",
+    "location": "Hangar bar Izola (Tomažičeva ulica 10a, 6310 Izola)",
+    "groupLimit": "4",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/hangar.jpg",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi na pub kviz v Hangar bar!" },
+      { "isBold": false, "newLine": true, "text": "Povabi prijatelje in se nam pridruži na pub kvizu na terasi Hangarja. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov."},
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Zmagovalne tri skupine prejmejo nagrado!" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink":"https://buy.stripe.com/9B600cbU8bH4cu6gLgg363T"
+  },
+
+  {
+    "id": "holmes-10-12-26",
+    "title": "Splošni pub kviz v Holmes pubu v Mariboru - ZADNJA MESTA",
+    "date": "Četrtek, 10. 12. 2026",
+    "time": "19:00",
+    "location": "Holmes pub (Žitna ulica 12, 2000 Maribor)",
+    "groupLimit": "4",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/holmes.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Kviz Mojster prihaja v Maribor! Pridi na splošni pub kviz v Holmes pub! 💡🍻" },
+      { "isBold": false, "newLine": true, "text": "Povabi kolege na pub kviz splošnih tematik na terasi Holmes puba. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih izzivov. 😎" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Zmagovalne 3 skupine prejmejo nagrado!" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 💪" },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink": "https://buy.stripe.com/3cI28k0bq7qOfGicv0g3700"
+  },
+
+  {
+    "id": "NewCastle-10-12-26",
+    "title": "Splošni pub kviz v New Castlu v Ljubljani - ZADNJA MESTA",
+    "date": "Četrtek, 10. 12. 2026",
     "time": "19:00",
     "location": "New Castle (Kržičeva ulica 3, 1000 Ljubljana)",
     "price": "24,00",
     "imgUrl": "assets/images/tickets/NC-kviz.png",
     "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v New Castle!💡 Če bo lepo vreme, bomo kviz izvedli zunaj. ☀️" },
-      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih in nepričakovanih izzivov.😎" },
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v New Castle!💡" },
+      { "isBold": false, "newLine": true, "text": "Vsak četrtek vas tam čaka približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih izzivov.😎" },
       { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado!" },
+      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado! 🍕" },
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-    { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-{ "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
+      { "isBold": false, "newLine": true, "text": "Se vidimo!" }
     ],
-    "stripeLink":"https://buy.stripe.com/4gM5kwcYcfXk0Lo9iOg3638"
-    },
+    "stripeLink":"https://buy.stripe.com/aFacMY3nCeTg1PseD8g363U"
+  },
 
-    {
-    "id": "forum-14-8-26",
-    "title": "Splošni pub kviz v Forum Caffèju v Slovenj Gradcu - RAZPRODANO",
-    "date": "Petek, 14. 8. 2026",
+  {
+    "id": "Bazilika-10-12-26",
+    "title": "BREZPLAČEN splošni pub kviz v Kopru - POLNO",
+    "date": "Četrtek, 10. 12. 2026",
+    "time": "19:00",
+    "location": "Bazilika (Ankaranska cesta 2, 6000 Koper - Planet Koper)",
+    "groupLimit": "4",
+    "price": "0,00",
+    "imgUrl": "assets/images/tickets/pina.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz v Baziliko v Kopru! 💡" },
+      { "isBold": false, "newLine": true, "text": "Kviz smo pripravili s Kulturnim izobraževalnim društvom Pina in Europe Direct Koper-Capodistria. 🌞" },
+      { "isBold": false, "newLine": true, "text": "Čaka vas približno deset kategorij splošnega znanja, vmes pa tudi nekaj vprašanj o Evropski uniji. 🇪🇺" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane. Število mest je omejeno, zato hitro prijavi skupino z 'nakupom' vstopnice za 0 EUR."},
+      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado! 💪"},
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink":"https://buy.stripe.com/fZu7sE4rGcL8dya0Mig3645"
+  },
+
+  {
+    "id": "forum-12-12-26",
+    "title": "Splošni pub kviz v Forum Caffèju v Slovenj Gradcu - ZADNJA MESTA",
+    "date": "Sobota, 12. 12. 2026",
     "time": "19:00",
     "location": "Forum Caffe (Pod Gradom 4, 2380 Slovenj Gradec)",
     "price": "24,00",
     "imgUrl": "assets/images/tickets/forum_caffe_sg.png",
     "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
       { "isBold": true, "newLine": true, "text": "Pridi na pub kviz v Forum v Slovenj Gradcu! Če ne veš kaj bi delal v petek, povabi kolege na pub kviz! 💡" },
       { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih izzivov. 😎 " },
       { "isBold": true, "newLine": true, "text": "Prvič slišiš za pub kviz?" },
@@ -59,270 +133,286 @@
       { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
       { "isBold": true, "newLine": true, "text": "Zmagovalne 3 skupine prejmejo nagrade!" },
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
       { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 💡" },
       { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
     ],
- "stripeLink": "https://buy.stripe.com/3cIaEQe2gh1o51EamSg363b"
+    "stripeLink": "https://buy.stripe.com/9B6eV66zOdPc0LoeD8g3646"
   },
 
-    {
-    "id": "Neks-18-8-26",
-    "title": "Splošni pub kviz na terasi v Neksa v Ljubljani",
-    "date": "Torek, 18. 8. 2026",
-    "time": "19:00",
-    "location": "Neks Lounge Bar (Rimska cesta 6, 1000 Ljubljana)",
-    "price": "24,00",
-    "imgUrl": "assets/images/tickets/neks.png",
-    "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz na teraso Neksa na Rimski cesti v centru Ljubljane! 😍" },
-      { "isBold": false, "newLine": true, "text": "Povabi kolege in se nam pridruži na pub kvizu splošnih tematik. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih izzivov. 💡" },
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalni dve skupini prejmeta nagrado!" },
-      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-      { "isBold": false, "newLine": true, "text": "V primeru slabega vremena bomo kviz prestavili drugam. O morebitnih spremembah vas bomo obvestili na mail, ki ga boste navedli ob nakupu vstopnice." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 😎" },
-      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
-    ],
-    "stripeLink": "https://buy.stripe.com/cNi4gs3nC26ugKm1Qmg363j"
-  },
-
-       {
-    "id": "holmes-19-8-26",
-    "title": "Splošni pub kviz v Holmes pubu v Mariboru",
-    "date": "Sreda, 19. 8. 2026",
-    "time": "19:00",
-    "location": "Holmes pub (Žitna ulica 12, 2000 Maribor)",
-    "groupLimit": "4",
-    "price": "24,00",
-    "imgUrl": "assets/images/tickets/holmes.png",
-    "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Kviz Mojster prihaja v Maribor! Pridi na splošni pub kviz v Holmes pub! 💡🍻" },
-      { "isBold": false, "newLine": true, "text": "Povabi kolege na pub kviz splošnih tematik na terasi Holmes puba. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih izzivov. 😎" },
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalne 3 skupine prejmejo nagrado!" },
-      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 💪" },
-      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
-    ],
-    "stripeLink": "https://buy.stripe.com/28E5kwe2gh1o9hU2Uqg363c"
-  },
-        {
-    "id": "Soca-20-8-26",
-    "title": "Splošni pub kviz v Soča baru v Kopru",
-    "date": "Četrtek, 20. 8. 2026",
-    "time": "19:00",
-    "location": "Soča bar (Pristaniška ulica 4, 6000 Koper)",
-    "groupLimit": "4",
-    "price": "24,00",
-    "imgUrl": "assets/images/tickets/soca.png",
-    "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi na pub kviz v Soča bar! ☀️🍹" },
-      { "isBold": false, "newLine": true, "text": "Zberi skupino do 4 oseb in se nam pridruži na pub kvizu splošnih tematik. Čaka vas približno 10 različnih tem, od glasbe, filmov in športa do bolj zabavnih izzivov. 💡"},
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalne tri skupine prejmejo nagrado! 🍻" },
-      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
- ],
-    "stripeLink":"https://buy.stripe.com/3cI28kaQ43ay8dQ9iOg363e"
-  },
-   {
-    "id": "NewCastle-19-8-26",
-    "title": "Splošni pub kviz v New Castlu v Ljubljani",
-    "date": "Sreda, 19. 8. 2026",
-    "time": "19:00",
-    "location": "New Castle (Kržičeva ulica 3, 1000 Ljubljana)",
-    "price": "24,00",
-    "imgUrl": "assets/images/tickets/NC-kviz.png",
-    "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v New Castle!💡 Če bo lepo vreme, bomo kviz izvedli zunaj. ☀️" },
-      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih in nepričakovanih izzivov.😎" },
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado!" },
-      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-    { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-{ "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
-    ],
-    "stripeLink":"https://buy.stripe.com/00w8wI3nCaD0fGigLgg363l"
-    },
-      {
-    "id": "NewCastle-20-8-26",
-    "title": "Splošni pub kviz v New Castlu v Ljubljani",
-    "date": "Četrtek, 20. 8. 2026",
-    "time": "19:00",
-    "location": "New Castle (Kržičeva ulica 3, 1000 Ljubljana)",
-    "price": "24,00",
-    "imgUrl": "assets/images/tickets/NC-kviz.png",
-    "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v New Castle!💡 Če bo lepo vreme, bomo kviz izvedli zunaj. ☀️" },
-      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih in nepričakovanih izzivov.😎" },
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado!" },
-      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-    { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-{ "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
-    ],
-    "stripeLink":"https://buy.stripe.com/7sY3cocYcdPc8dQ3Yug3639"
-    },
-
-       {
-    "id": "Art-21-8-26",
-    "title": "Splošni pub kviz v Artu v Novem mestu",
-    "date": "Petek, 21.8. 2026",
-    "time": "20:00",
-    "location": "KCJT Art caffe, Novo mesto (Novi trg 5, 8000 Novo mesto)",
-    "groupLimit": "4",
-    "price": "24,00",
-    "imgUrl": "assets/images/tickets/artnm.png",
-    "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Kviz Mojster v Novem mestu! Pridi na splošni pub kviz v Art Caffe! 😎" },
-      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij - od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov." },
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-   { "isBold": true, "newLine": true, "text": "Prvič slišiš za pub kviz?" },
-   { "isBold": false, "newLine": true, "text": "Gre za zabaven večer v sproščeni atmosferi. Mi postavljamo vprašanja, vi pa s skupino odgovarjate na listke brez izpostavljanja! Zagotovljena dobra volja in priložnost, da se s kolegi kvalitetno podružite brez telefonov. 🫶" },
-      { "isBold": true, "newLine": true, "text": "Zmagovalna ekipa prejme nagrade." },
-      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu!" },
-{ "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
-    ],
-    "stripeLink":"https://buy.stripe.com/14A00c2jyaD0alYeD8g363k"
-  },
-
-
-        {
-    "id": "Gust-23-8-26",
+  {
+    "id": "Gust-15-12-26",
     "title": "Splošni pub kviz v Guštu v Celju",
-    "date": "Nedelja, 23. 8. 2026",
-    "time": "18:00",
+    "date": "Torek, 15. 12. 2026",
+    "time": "19:00",
     "location": "Gušt Pub (Ljubljanska cesta 7, 3000 Celje)",
     "groupLimit": "4",
     "price": "24,00",
     "imgUrl": "assets/images/tickets/gust.png",
     "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Iščeš plan za nedeljo? Povabi kolege na pub kviz! 💪" },
-      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov. 😄" },
+      { "isBold": true, "newLine": true, "text": "Torkov večer malo drugače! Povabi kolege na pub kviz! 💪 😉" },
+      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij. Od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov. 😄" },
       { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
       { "isBold": true, "newLine": true, "text": "Zmagovalne ekipe prejmejo nagrade." },
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
       { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu!" },
       { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
     ],
-    "stripeLink":"https://buy.stripe.com/7sY8wIbU8h1oeCedz4g363d"
+    "stripeLink":"https://buy.stripe.com/3cI4gs3nCdPceCefHcg3705"
   },
 
-   {
-    "id": "Neks-25-8-26",
-    "title": "Splošni pub kviz na terasi v Neksa v Ljubljani",
-    "date": "Torek, 25. 8. 2026",
+  {
+    "id": "r13-15-12-26",
+    "title": "Splošni pub kviz v baru R XIII v Ljubljani (nekdanji Foerster) - ŠE NEKAJ MEST",
+    "date": "Torek, 15. 12. 2026",
     "time": "19:00",
-    "location": "Neks Lounge Bar (Rimska cesta 6, 1000 Ljubljana)",
+    "location": "Bar R XIII (Rimska cesta 13, 1000 Ljubljana)",
     "price": "24,00",
-    "imgUrl": "assets/images/tickets/neks.png",
+    "imgUrl": "assets/images/tickets/R13.png",
     "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz na teraso Neksa na Rimski cesti v centru Ljubljane! 😍" },
-      { "isBold": false, "newLine": true, "text": "Povabi kolege in se nam pridruži na pub kvizu splošnih tematik. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih izzivov. 💡" },
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v Bar XIII na Rimsko, kjer je do poletja stal Foerster! 💡" },
+      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih izzivov.😎" },
       { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalni dve skupini prejmeta nagrado!" },
+      { "isBold": true, "newLine": true, "text": "Najboljši prejmejo nagrado! 🍻" },
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-      { "isBold": false, "newLine": true, "text": "V primeru slabega vremena bomo kviz prestavili drugam. O morebitnih spremembah vas bomo obvestili na mail, ki ga boste navedli ob nakupu vstopnice." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 😎" },
-      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
+      { "isBold": false, "newLine": true, "text": "Se vidimo!" }
     ],
-    "stripeLink": "https://buy.stripe.com/9B6fZabU8h1o0LobqWg3633"
+    "stripeLink":"https://buy.stripe.com/9B64gsf6kh1o65IgLgg363V"
   },
 
-
-
-   {
-    "id": "dvortacen-26-8-26",
-    "title": "Splošni pub kviz na terasi Kavarne Dvor Tacen",
-    "date": "Sreda, 26. 8. 2026",
+  {
+    "id": "dvortacen-15-12-26",
+    "title": "Splošni pub kviz v Kavarni Dvor Tacen",
+    "date": "Torek, 15. 12. 2026",
     "time": "19:00",
     "location": "Kavarna Dvor Tacen (Pot sodarjev 2, 1211 Ljubljana - Šmartno)",
     "groupLimit": "4",
     "price": "24,00",
     "imgUrl": "assets/images/tickets/dvortacen.png",
     "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz NA TERASO Dvora Tacen! 💡" },
-      { "isBold": false, "newLine": true, "text": "Povabi kolege na pub kviz splošnih tematik. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov. 😎  V primeru lepega vremena, bo kviz na zunanji terasi." },
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz v Dvor Tacen! 💡" },
+      { "isBold": false, "newLine": true, "text": "Povabi kolege na pub kviz splošnih tematik. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov. 😎" },
       { "isBold": true, "newLine": true, "text": "Prvič slišiš za pub kviz?" },
       { "isBold": false, "newLine": true, "text": "Gre za zabaven večer v sproščeni atmosferi. Mi postavljamo vprašanja, vi pa s skupino odgovarjate na listke brez izpostavljanja! Zagotovljena dobra volja in priložnost, da s svojo družbo nazdravite na lep večer!" },
       { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
       { "isBold": true, "newLine": true, "text": "Zmagovalne 3 skupine prejmejo nagrado!" },
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
       { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 💪" },
       { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
     ],
-    "stripeLink":"https://buy.stripe.com/cNibIUaQ47qO51E7aGg3637"
+    "stripeLink":"https://buy.stripe.com/cNi3coaQ4bH48dQ2Uqg363W"
   },
-      {
-    "id": "zlatilev-27-8-26",
-    "title": "Splošni pub kviz v pivnici Zlati lev v Mariboru",
-    "date": "Četrtek, 27. 8. 2026",
+
+  {
+    "id": "Fenix-15-12-26",
+    "title": "Splošni pub kviz v Fenix bar & more v Kranju",
+    "date": "Torek, 15. 12. 2026",
+    "time": "19:00",
+    "location": "FENIX BAR & MORE (Smledniška cesta 138)",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/kranj.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo! 💪" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": false, "newLine": true, "text": "Povabi kolege na pub kvizu splošnih tematik. Čaka vas približno 10 tematskih kategorij - od filma, glasbe, geografije in športa do bolj zabavnih in nepričakovanih izzivov. 🍻" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Zmagovalne tri skupine prejmejo nagrado!" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 💡" },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink": "https://buy.stripe.com/8x2bIUaQ4h1o2Twcv0g3703"
+  },
+
+  {
+    "id": "Neboticnik-15-12-26",
+    "title": "Splošni pub kviz z razgledom v kavarni Nebotičnik - ZADNJA MESTA",
+    "date": "Torek, 15. 12. 2026",
+    "time": "19:00",
+    "location": "Nebotičnik (Štefanova ulica 1, 1000 Ljubljana)",
+    "groupLimit": "4",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/neboticnik.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Vabljeni na splošni pub kviz v kavarno na vrhu Nebotičnika! 😍" },
+      { "isBold": false, "newLine": true, "text": "Povabi prijatelje in se nam pridruži na pub kvizu splošnih tematik. Vsak drugi torek ob 19.00 se lahko s skupino preizkusite v približno 10 tematskih kategorijah – od filma, glasbe, geografije in športa do bolj zabavnih izzivov. 💡" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Prve tri skupine prejmejo nagrado! 🥂" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Se vidimo!" },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink": "https://buy.stripe.com/fZu14gcYceTg79M9iOg363X"
+  },
+
+  {
+    "id": "holmes-16-12-26",
+    "title": "Splošni pub kviz v Holmes pubu v Mariboru",
+    "date": "Sreda, 16. 12. 2026",
+    "time": "19:00",
+    "location": "Holmes pub (Žitna ulica 12, 2000 Maribor)",
+    "groupLimit": "4",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/holmes.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Kviz Mojster prihaja v Maribor! Pridi na splošni pub kviz v Holmes pub! 💡🍻" },
+      { "isBold": false, "newLine": true, "text": "Povabi kolege na pub kviz splošnih tematik na terasi Holmes puba. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih izzivov. 😎" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Zmagovalne 3 skupine prejmejo nagrado!" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 💪" },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink": "https://buy.stripe.com/aFafZagao9yWeCe1Qmg3701"
+  },
+
+  {
+    "id": "Oranzerija-17-12-26",
+    "title": "Splošni pub kviz v Oranžeriji v Mengšu - ZADNJA MESTA",
+    "date": "Četrtek, 17. 12. 2026",
+    "time": "19:00",
+    "location": "Oranžerija (Šolska ulica 4, 1234 Mengeš)",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/oranzerija.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v Oranžerijo!💡☀️" },
+      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij splošnega znanja – od filma, glasbe, geografije in športa do bolj zabavnih izzivov.😎" },
+      { "isBold": true, "newLine": true, "text": "Prvič slišiš za pub kviz?" },
+      { "isBold": false, "newLine": true, "text": "Gre za zabaven večer v sproščeni atmosferi. Mi postavljamo vprašanja, vi pa s skupino odgovarjate na listke brez izpostavljanja! Zagotovljena dobra volja in priložnost, da s svojo družbo nazdravite na lep večer!" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado! 🍕" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
+      { "isBold": false, "newLine": true, "text": "Se vidimo!" }
+    ],
+    "stripeLink":"https://buy.stripe.com/eVq00c3nC12q51E9iOg3704"
+  },
+
+
+  {
+    "id": "Gobjahiska-18-12-26",
+    "title": "Splošni pub kviz v Gobji hiški v Žužemberku",
+    "date": "Petek, 18. 12. 2026",
+    "time": "19:00",
+    "location": "Pizzeria Gobja hiška, Žužemberk (Grajski trg 11, 8360 Žužemberk)",
+    "groupLimit": "4",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/gobjahiska.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Kviz Mojster v Žužemberku! Pridi na splošni pub kviz v Gobjo hiško! 😎" },
+      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij - od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov." },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Prvič slišiš za pub kviz?" },
+      { "isBold": false, "newLine": true, "text": "Gre za zabaven večer v sproščeni atmosferi. Mi postavljamo vprašanja, vi pa s skupino odgovarjate na listke brez izpostavljanja! Zagotovljena dobra volja in priložnost, da se s kolegi kvalitetno podružite brez telefonov. 🫶" },
+      { "isBold": true, "newLine": true, "text": "Zmagovalne tri ekipe prejmejo nagrado." },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu!" },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink":"https://buy.stripe.com/3cI8wI6zO9yWeCe1Qmg3642"
+  },
+
+
+  {
+    "id": "zlatilev-22-12-26",
+    "title": "Splošni pub kviz v pivnici Zlati lev v Mariboru - proste mize ob ligi",
+    "date": "Torek, 22. 12. 2026",
     "time": "19:00",
     "location": "Pivnica Zlati lev (Vodnikov trg 4, 2000 Maribor)",
     "groupLimit": "4",
     "price": "24,00",
     "imgUrl": "assets/images/tickets/zlati_lev.png",
     "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
       { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz v pivnico Zlati lev! 💡🍻" },
-      { "isBold": false, "newLine": true, "text": "Povabi kolege na pub kviz splošnih tematik. Čaka vas približno 10 različnih kategorij – od filma, glasbe, zgodovine in športa do bolj zabavnih izzivov. 😎" },
+      { "isBold": false, "newLine": true, "text": "Na kvizu bo tekmovalo 7 ekip, ki v letošnji sezoni lige tekmujejo za skupno zmago in pokal. Poleg njih pa boste tekmovale izvenligaške ekipe, za katere bo dogodek potekal kot običajen splošni pub kviz. Tudi vi se seveda potegujete za najboljša mesta in nagrade večera. Čaka vas približno 10 kategorij splošnega znanja. 😎" },
       { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
       { "isBold": true, "newLine": true, "text": "Zmagovalne 3 skupine prejmejo nagrado!" },
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
       { "isBold": false, "newLine": true, "text": "Se vidimo na kvizu! 💪" },
       { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
     ],
-    "stripeLink": "https://buy.stripe.com/7sYaEQe2gfXk1Ps1Qmg3635"
+    "stripeLink": "https://buy.stripe.com/aFacMYcYccL851E2Uqg363Y"
   },
-        {
-    "id": "NewCastle-27-8-26",
-    "title": "Splošni pub kviz v New Castlu v Ljubljani",
-    "date": "Četrtek, 27. 8. 2026",
+
+  {
+    "id": "r13-22-12-26",
+    "title": "ZADNJI pub kviz leta: splošni kviz o letu 2026 v baru R XIII v Ljubljani (nekdanji Foerster)",
+    "date": "Torek, 22. 12. 2026",
+    "time": "19:00",
+    "location": "Bar R XIII (Rimska cesta 13, 1000 Ljubljana)",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/2026kviz.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v Bar XIII na Rimsko, kjer je do poletja stal Foerster! Ob koncu leta smo pripravili poseben kviz, posvečen letu 2026.  💡" },
+      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 splošnih tematskih kategorij, s katerimi se bomo sprehodili skozi preteklo leto – od filma, glasbe, geografije in športa do bolj zabavnih izzivov.😎" },
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Najboljši prejmejo nagrado! 🍻" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
+      { "isBold": false, "newLine": true, "text": "Se vidimo!" }
+    ],
+    "stripeLink":"https://buy.stripe.com/8x2cMYaQ49yWeCedz4g363Z"
+  },
+
+  {
+    "id": "Hangar-23-12-26",
+    "title": "ZADNJI pub kviz leta: splošni kviz o letu 2026 v Hangar baru v Izoli",
+    "date": "Sreda, 23. 12. 2026",
+    "time": "19:00",
+    "location": "Hangar bar Izola (Tomažičeva ulica 10a, 6310 Izola)",
+    "groupLimit": "4",
+    "price": "24,00",
+    "imgUrl": "assets/images/tickets/2026kviz.png",
+    "longDescArray": [
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi na pub kviz v Hangar bar!" },
+      { "isBold": false, "newLine": true, "text": "Povabi prijatelje in se nam pridruži na pub kvizu na terasi Hangarja. Ob koncu leta smo pripravili poseben kviz, posvečen letu 2026. Čaka vas približno 10 tematskih kategorij, s katerimi se bomo sprehodili skozi preteklo leto – od filma, glasbe, zgodovine in športa do bolj zabavnih in nepričakovanih izzivov.✨"},
+      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
+      { "isBold": true, "newLine": true, "text": "Zmagovalne tri skupine prejmejo nagrado! 🍻" },
+      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
+    ],
+    "stripeLink":"https://buy.stripe.com/8x228k3nCh1o2Tw3Yug3640"
+  },
+
+  {
+    "id": "NewCastle-23-12-26",
+    "title": "ZADNJI pub kviz leta: splošni kviz o letu 2026 v New Castlu v Ljubljani",
+    "date": "Sreda, 23. 12. 2026",
     "time": "19:00",
     "location": "New Castle (Kržičeva ulica 3, 1000 Ljubljana)",
     "price": "24,00",
-    "imgUrl": "assets/images/tickets/NC-kviz.png",
+    "imgUrl": "assets/images/tickets/2026kviz.png",
     "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v New Castle!💡 Če bo lepo vreme, bomo kviz izvedli zunaj. ☀️" },
-      { "isBold": false, "newLine": true, "text": "Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih in nepričakovanih izzivov.😎" },
+      { "isBold": true, "newLine": true, "text": "En teden, en kviz, izberi svojo lokacijo!" },
+      { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
+      { "isBold": true, "newLine": true, "text": "Pridi s kolegi na splošni pub kviz v New Castle! Ob koncu leta smo pripravili poseben kviz, posvečen letu 2026.💡" },
+      { "isBold": false, "newLine": true, "text": "To sredo vas tam čaka približno 10 tematskih kategorij, s katerimi se bomo sprehodili skozi preteklo leto – od filma, glasbe, geografije in športa do bolj zabavnih izzivov.😎" },
       { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado!" },
+      { "isBold": true, "newLine": true, "text": "Zmagovalci prejmejo nagrado! 🍕" },
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-    { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-{ "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
+      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
+      { "isBold": false, "newLine": true, "text": "Se vidimo!" }
     ],
-    "stripeLink":"https://buy.stripe.com/eVqbIU6zO12qgKm3Yug363a"
-    },
-        {
-    "id": "Vitamincek-27-8-26",
-    "title": "Splošni pub kviz v Baru Vitaminček ob morju v Izoli",
-    "date": "Četrtek, 27. 8. 2026",
-    "time": "20:00",
-    "location": "Bar Vitaminček (Kopališka ulica 12, 6310 Izola)",
-    "groupLimit": "4",
-    "price": "24,00",
-    "imgUrl": "assets/images/tickets/vitamincek.png",
-    "longDescArray": [
-      { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz ob morje v izolski Vitaminček! 🌊☀️" },
-      { "isBold": false, "newLine": true, "text": "Povabi kolege in se nam pridruži na pub kvizu splošnih tematik. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih in nepričakovanih izzivov. 😁" },
-      { "isBold": false, "newLine": true, "text": "Posamezna tekmovalna skupina lahko vsebuje do 4 člane." },
-      { "isBold": true, "newLine": true, "text": "Zmagovalne tri skupine prejmejo nagrado! 💪" },
-      { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
-{ "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
-      { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza kupec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."}
-    ],
-    "stripeLink":"https://buy.stripe.com/3cI3co1fucL89hUeD8g363h"
+    "stripeLink":"https://buy.stripe.com/eVqdR20bq5iG65Idz4g3641"
   }
+
 ]
