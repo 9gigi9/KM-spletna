@@ -4,9 +4,9 @@
     "title": "Kviz za doma: Alpha 26",
     "shortDesc": "Testni kviz za doma 1",
     "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "",
-    "discountPercentage": "",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
     "imgUrl": "assets/images/products/gallery/cardimage/delta.jpg",
     "isDescArray": false,
     "longDescArray": [],
@@ -16,16 +16,16 @@
     ],
     "stripeLink": "https://buy.stripe.com/fZucMY5vKcL8dya0Mig3706",
     "stripeTestLink": "https://buy.stripe.com/test_eVq9AV1MQ9msc8T1LL5J603",
-    "quizId": "quiz-alfa-2026"
+    "isHomeQuiz": true
   },
   {
     "id": "quiz-beta-2026",
     "title": "Kviz za doma: Beta 26",
     "shortDesc": "Testni kviz za doma 2",
     "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "",
-    "discountPercentage": "",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
     "imgUrl": "assets/images/products/gallery/cardimage/ipsilon.jpg",
     "isDescArray": false,
     "longDescArray": [],
@@ -35,16 +35,16 @@
     ],
     "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
     "stripeTestLink": "https://buy.stripe.com/test_7sYbJ377a9ms3Cnbml5J604",
-    "quizId": "quiz-beta-2026"
+    "isHomeQuiz": true
   },
   {
     "id": "quiz-gama-2026",
     "title": "Kviz za doma: Gama 26",
     "shortDesc": "Testni kviz za doma 3",
     "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "",
-    "discountPercentage": "",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
     "imgUrl": "assets/images/products/gallery/cardimage/sigma.jpg",
     "isDescArray": false,
     "longDescArray": [],
@@ -54,7 +54,7 @@
     ],
     "stripeLink": "https://buy.stripe.com/3cI8wIf6kdPc0LoeD8g3707",
     "stripeTestLink": "https://buy.stripe.com/test_00wbJ32QUbuA0qb2PP5J605",
-    "quizId": "quiz-gama-2026"
+    "isHomeQuiz": true
   },
   {
     "id": "quiz-hp",
@@ -63,7 +63,7 @@
     "price": "19,99",
     "onDiscount": true,
     "discountPercentage": "25",
-    "promoCode": "HP25",
+    "promoCode": "KM25",
     "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
     "isDescArray": true,
     "longDescArray": [
@@ -83,16 +83,16 @@
     ],
     "stripeLink": "https://buy.stripe.com/3cI7sE7DScL83XA9iOg360n",
     "stripeTestLink": "https://buy.stripe.com/test_cNiaEZgHKcyEeh1dut5J601",
-    "quizId": "quiz-hp"
+    "isHomeQuiz": true
   },
   {
     "id": "bundle-2",
     "title": "store.springBundleTwo.title",
     "shortDesc": "store.springBundleTwo.shortDesc",
     "price": "32,99",
-    "onDiscount": false,
-    "discountPrice": "26,24",
+    "onDiscount": true,
     "discountPercentage": "25",
+    "promoCode": "KM25",
     "imgUrl": "assets/images/products/gallery/cardimage/bundle2.jpg",
     "isDescArray": true,
     "longDescArray": [
@@ -123,9 +123,9 @@
     "title": "store.springBundleThree.title",
     "shortDesc": "store.springBundleThree.shortDesc",
     "price": "42,99",
-    "onDiscount": false,
-    "discountPrice": "33,74",
+    "onDiscount": true,
     "discountPercentage": "25",
+    "promoCode": "KM25",
     "imgUrl": "assets/images/products/gallery/cardimage/bundle3.jpg",
     "isDescArray": true,
     "longDescArray": [
@@ -156,9 +156,9 @@
     "title": "store.springBundleFour.title",
     "shortDesc": "store.springBundleFour.shortDesc",
     "price": "49,99",
-    "onDiscount": false,
-    "discountPrice": "37,49",
+    "onDiscount": true,
     "discountPercentage": "25",
+    "promoCode": "KM25",
     "imgUrl": "assets/images/products/gallery/cardimage/bundle4.jpg",
     "isDescArray": true,
     "longDescArray": [

@@ -19,9 +19,9 @@
         @if (loadingOwnedQuizzes()) {
           <app-loading />
         } @else {
-          @for (quiz of bundleQuizzes(); track quiz.quizId) {
-            @let selected = selectedQuizIds().includes(quiz.quizId!);
-            @let owned = ownedQuizIds.value().includes(quiz.quizId!);
+          @for (quiz of bundleQuizzes(); track quiz.id) {
+            @let selected = selectedQuizIds().includes(quiz.id);
+            @let owned = ownedQuizIds.value().includes(quiz.id);
             @let locked =
               owned || (!selected && selectedQuizIds().length >= bundleSize);
             <label class="bundle-option" [class.locked]="locked">
@@ -29,7 +29,7 @@
                 type="checkbox"
                 [checked]="selected"
                 [disabled]="locked"
-                (change)="toggleSelected(quiz.quizId!)"
+                (change)="toggleSelected(quiz.id)"
               />
               <img [src]="quiz.imgUrl" alt="" />
               <span>{{ quiz.title | translate }}</span>
@@ -67,11 +67,11 @@
             (loginClick)="authService.signInWithGoogle()"
           />
         </div>
-      } @else if (ownedQuizIds.value().includes(product().quizId!)) {
+      } @else if (ownedQuizIds.value().includes(product().id)) {
         <a
           class="main-button"
           routerLink="/my-quizzes"
-          [queryParams]="{ quiz: product().quizId }"
+          [queryParams]="{ quiz: product().id }"
           >{{ "store.goToQuiz" | translate }}</a
         >
       } @else {

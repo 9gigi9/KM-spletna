@@ -50,7 +50,8 @@ export class MyQuizzesComponent {
 
   // imgUrl of the store product that sells that quiz alone
   cover(quizId: string): string | undefined {
-    return this.products()?.find((product) => product.quizId === quizId)
-      ?.imgUrl;
+    return this.products()?.find(
+      (product) => product.isHomeQuiz && product.id === quizId,
+    )?.imgUrl;
   }
 }

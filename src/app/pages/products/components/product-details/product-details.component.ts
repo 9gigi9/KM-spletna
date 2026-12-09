@@ -38,10 +38,10 @@ export class ProductDetailsComponent {
 
   private readonly products = toSignal(this.productService.products$);
   readonly homeQuiz = computed(
-    () => !!(this.product().quizId || this.product().bundleSize),
+    () => !!(this.product().isHomeQuiz || this.product().bundleSize),
   );
   readonly bundleQuizzes = computed(
-    () => this.products()?.filter((product) => product.quizId) ?? [],
+    () => this.products()?.filter((product) => product.isHomeQuiz) ?? [],
   );
 
   readonly ownedQuizIds = rxResource({
