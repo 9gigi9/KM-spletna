@@ -3,7 +3,7 @@ import {
   collection,
   doc,
   getDoc,
-  getFirestore,
+  initializeFirestore,
   onSnapshot,
   query,
   QuerySnapshot,
@@ -18,7 +18,9 @@ export class QuizService {
   // firestore lives here, not in FirebaseService, so it loads only with my-quizzes
   private readonly firebase = inject(FirebaseService);
   private readonly firestore = this.firebase.isBrowser
-    ? getFirestore(this.firebase.app)
+    ? initializeFirestore(this.firebase.app, {
+        experimentalForceLongPolling: true,
+      })
     : null;
 
   // live, so new purchases from the stripe webhook show up without a reload
