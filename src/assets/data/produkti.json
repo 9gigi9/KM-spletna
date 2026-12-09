@@ -1,6 +1,6 @@
 [
   {
-    "id": "quiz-alpha-26",
+    "id": "quiz-alfa-2026",
     "title": "Kviz za doma: Alpha 26",
     "shortDesc": "Testni kviz za doma 1",
     "price": "19,99",
@@ -14,12 +14,12 @@
     "gallery": [
       { "type": "image", "src": "assets/images/products/gallery/cardimage/delta.jpg" }
     ],
-    "stripeLink": "https://buy.stripe.com/test_8x28wO4O94wu9Zkao7eEo01",
+    "stripeLink": "https://buy.stripe.com/fZucMY5vKcL8dya0Mig3706",
     "stripeTestLink": "https://buy.stripe.com/test_eVq9AV1MQ9msc8T1LL5J603",
-    "quizId": "quiz-alpha-26"
+    "quizId": "quiz-alfa-2026"
   },
   {
-    "id": "quiz-beta-26",
+    "id": "quiz-beta-2026",
     "title": "Kviz za doma: Beta 26",
     "shortDesc": "Testni kviz za doma 2",
     "price": "19,99",
@@ -35,10 +35,10 @@
     ],
     "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
     "stripeTestLink": "https://buy.stripe.com/test_7sYbJ377a9ms3Cnbml5J604",
-    "quizId": "quiz-beta-26"
+    "quizId": "quiz-beta-2026"
   },
   {
-    "id": "quiz-gama-26",
+    "id": "quiz-gama-2026",
     "title": "Kviz za doma: Gama 26",
     "shortDesc": "Testni kviz za doma 3",
     "price": "19,99",
@@ -52,45 +52,18 @@
     "gallery": [
       { "type": "image", "src": "assets/images/products/gallery/cardimage/sigma.jpg" }
     ],
-    "stripeLink": "https://buy.stripe.com/test_cNi00i5Sd5Ayb3o0NxeEo00",
+    "stripeLink": "https://buy.stripe.com/3cI8wIf6kdPc0LoeD8g3707",
     "stripeTestLink": "https://buy.stripe.com/test_00wbJ32QUbuA0qb2PP5J605",
-    "quizId": "quiz-gama-26"
-  },
-  {
-    "id": "quiz-film",
-    "title": "store.digitalQuizMovies.title",
-    "shortDesc": "store.digitalQuizMovies.shortDesc",
-    "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "14,99",
-    "discountPercentage": "25",
-    "imgUrl": "assets/images/products/kviz-doma/movies/filmi1.png",
-    "isDescArray": true,
-    "longDescArray": [
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part1" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part2" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part3" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part4" },
-      { "isBold": false, "newLine": true, "text": "store.digitalQuizMovies.longDesc.part5" }
-    ],
-    "gallery": [
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi1.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi2.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi3.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/movies/filmi4.png" }
-    ],
-    "stripeLink": "https://buy.stripe.com/14A8wI0bqbH4alYdz4g361v",
-    "stripeTestLink": "https://buy.stripe.com/test_14A00l1MQbuAeh1fCB5J602",
-    "quizId": "quiz-film"
+    "quizId": "quiz-gama-2026"
   },
   {
     "id": "quiz-hp",
     "title": "store.digitalQuizHP.title",
     "shortDesc": "store.digitalQuizHP.shortDesc",
     "price": "19,99",
-    "onDiscount": false,
-    "discountPrice": "14,99",
-    "discountPercentage":"25",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "HP25",
     "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
     "isDescArray": true,
     "longDescArray": [
