@@ -263,8 +263,7 @@
     "quizError": "Couldn't load this quiz. Please try again later.",
     "quizNotShowing": "Quiz not showing?",
     "openInNewTab": "Open the quiz in a new tab",
-    "fullscreen": "Fullscreen",
-    "exitFullscreen": "Exit fullscreen"
+    "fullscreen": "Fullscreen"
   },
   "inAppBrowser": {
     "title": "Important information 👇",

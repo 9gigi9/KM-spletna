@@ -243,8 +243,7 @@
     "quizError": "Kviza ni bilo mogoče naložiti. Poskusite znova kasneje.",
     "quizNotShowing": "Kviz se ne prikaže?",
     "openInNewTab": "Odpri kviz v novem zavihku",
-    "fullscreen": "Celozaslonski prikaz",
-    "exitFullscreen": "Izhod iz celozaslonskega prikaza"
+    "fullscreen": "Celozaslonski način"
   },
   "inAppBrowser": {
     "title": "Pomembna informacija 👇",
