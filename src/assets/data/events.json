@@ -38,11 +38,11 @@
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
     { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
 { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" } 
+          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
     ],
     "stripeLink":"https://buy.stripe.com/4gM5kwcYcfXk0Lo9iOg3638"
     },
-    
+
     {
     "id": "forum-14-8-26",
     "title": "Splošni pub kviz v Forum Caffèju v Slovenj Gradcu - RAZPRODANO",
@@ -65,7 +65,7 @@
     ],
  "stripeLink": "https://buy.stripe.com/3cIaEQe2gh1o51EamSg363b"
   },
-  
+
     {
     "id": "Neks-18-8-26",
     "title": "Splošni pub kviz na terasi v Neksa v Ljubljani",
@@ -87,7 +87,7 @@
     ],
     "stripeLink": "https://buy.stripe.com/cNi4gs3nC26ugKm1Qmg363j"
   },
-  
+
        {
     "id": "holmes-19-8-26",
     "title": "Splošni pub kviz v Holmes pubu v Mariboru",
@@ -145,7 +145,7 @@
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
     { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
 { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" } 
+          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
     ],
     "stripeLink":"https://buy.stripe.com/00w8wI3nCaD0fGigLgg363l"
     },
@@ -165,11 +165,11 @@
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
     { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
 { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" } 
+          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
     ],
     "stripeLink":"https://buy.stripe.com/7sY3cocYcdPc8dQ3Yug3639"
     },
-    
+
        {
     "id": "Art-21-8-26",
     "title": "Splošni pub kviz v Artu v Novem mestu",
@@ -194,7 +194,7 @@
     "stripeLink":"https://buy.stripe.com/14A00c2jyaD0alYeD8g363k"
   },
 
-    
+
         {
     "id": "Gust-23-8-26",
     "title": "Splošni pub kviz v Guštu v Celju",
@@ -216,7 +216,7 @@
     ],
     "stripeLink":"https://buy.stripe.com/7sY8wIbU8h1oeCedz4g363d"
   },
-  
+
    {
     "id": "Neks-25-8-26",
     "title": "Splošni pub kviz na terasi v Neksa v Ljubljani",
@@ -301,7 +301,7 @@
       { "isBold": false, "newLine": true, "text": "Število mest je omejeno, zato priporočamo zgodnjo rezervacijo." },
     { "isBold": false, "newLine": true, "text": "*Opozorilo: v istem tednu se lahko udeležite le enega Kviz Mojstrovega splošnega pub kviza (liga šteje za splošni kviz). Hvala za fer igro!" },
 { "isBold": false, "newLine": true, "text": "Politika vračil: Denarja ne vračamo. Ob odjavi več kot 72 ur pred začetkom kviza udeleženec prejme bon v vrednosti vstopnice, ki ga lahko unovči na kateremkoli kvizu v roku 6 mesecev, kasnejših odjav ne upoštevamo."},
-          { "isBold": false, "newLine": true, "text": "Se vidimo!" } 
+          { "isBold": false, "newLine": true, "text": "Se vidimo!" }
     ],
     "stripeLink":"https://buy.stripe.com/eVqbIU6zO12qgKm3Yug363a"
     },
@@ -313,7 +313,7 @@
     "location": "Bar Vitaminček (Kopališka ulica 12, 6310 Izola)",
     "groupLimit": "4",
     "price": "24,00",
-    "imgUrl": "assets/images/tickets/vitaminček.png",
+    "imgUrl": "assets/images/tickets/vitamincek.png",
     "longDescArray": [
       { "isBold": true, "newLine": true, "text": "Pridi na splošni pub kviz ob morje v izolski Vitaminček! 🌊☀️" },
       { "isBold": false, "newLine": true, "text": "Povabi kolege in se nam pridruži na pub kvizu splošnih tematik. Čaka vas približno 10 tematskih kategorij – od filma, glasbe, geografije in športa do bolj zabavnih in nepričakovanih izzivov. 😁" },
