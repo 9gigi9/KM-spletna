@@ -1,0 +1,10 @@
+<button type="button" class="google-signin-btn" (click)="onClick()">
+  <img class="google-signin-logo" src="assets/images/google-logo.svg" alt="" />
+  <span class="google-signin-text">{{
+    "header.signInWithGoogle" | translate
+  }}</span>
+</button>
+
+@if (showInAppBrowserModal()) {
+  <app-in-app-browser-modal (closeClick)="showInAppBrowserModal.set(false)" />
+}

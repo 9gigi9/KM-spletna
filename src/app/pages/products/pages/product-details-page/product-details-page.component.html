@@ -1,0 +1,9 @@
+<div class="background">
+  <div class="container py-4 text-black">
+    @if (product(); as product) {
+      <app-product-details [product]="product" />
+    } @else {
+      <app-loading />
+    }
+  </div>
+</div>

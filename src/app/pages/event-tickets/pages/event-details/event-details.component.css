@@ -10,17 +10,18 @@
   background-color: #faf8f6;
   color: black;
   height: auto;
-  min-height: calc(80vh - 60px); /* Adjust 60px to match the height of your header */
+  min-height: calc(
+    80vh - 60px
+  ); /* Adjust 60px to match the height of your header */
   padding: 15vh;
   padding-top: 5vh;
-  width: 40vw;
-  min-width: 700px;
+  width: 60%;
 }
 
 .event-image {
   width: 100%;
   height: auto;
-/*  display: block;*/
+  /*  display: block;*/
   object-fit: cover;
 }
 
@@ -34,13 +35,14 @@ h2 {
   line-height: 1.2;
   margin: 0;
   padding-top: 10px;
+  padding-bottom: 20px;
 }
-.text{
- text-align: justify;
+.text {
+  text-align: justify;
 }
 
 .event-datetime {
-/*  font-size: 0.95rem;*/
+  /*  font-size: 0.95rem;*/
   margin-bottom: 1rem;
 }
 
@@ -75,27 +77,16 @@ h2 {
   white-space: nowrap;
 }
 
-
-.buy-button {
-  font-family: "DM Serif Text", serif;
-  font-size: 1.4rem;
-  background-color: #ffb800;
-  color: #000;
-  padding: 0.4rem 1.2rem;
-  border: none;
-  border-radius: 6px;
-  font-weight: normal;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-}
-
-.buy-button:hover {
-  background-color: #e0a700;
-}
-
 .event-description {
   font-size: 0.95rem;
   line-height: 1.6;
+}
+
+@media (min-width: 721px) and (max-width: 1024px) {
+  .event-container {
+    width: 85%;
+    padding: 5vh 4vw;
+  }
 }
 
 @media (max-width: 720px) {
@@ -107,8 +98,8 @@ h2 {
   }
 
   .event-info {
-   padding: 20px;
-   padding-top: 0;
+    padding: 20px;
+    padding-top: 0;
   }
 
   h2 {
@@ -124,8 +115,8 @@ h2 {
     font-size: 1.2rem;
   }
 
-  .buy-button {
-/*    width: 100%;*/
+  .main-button {
+    /*    width: 100%;*/
     font-size: 1.3rem;
   }
 

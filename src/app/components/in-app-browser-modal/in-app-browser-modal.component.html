@@ -1,0 +1,41 @@
+<div class="modal d-block text-black text-start fs-6" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-title">
+          {{ "inAppBrowser.title" | translate }}
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          (click)="closeClick.emit()"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <p class="mb-0" [innerText]="'inAppBrowser.text' | translate"></p>
+      </div>
+      <div class="modal-footer flex-nowrap">
+        @if (isIos) {
+          <button
+            type="button"
+            class="btn btn-dark font-title flex-fill"
+            (click)="openInSafari()"
+          >
+            {{ "inAppBrowser.openInSafari" | translate }}
+          </button>
+        }
+        <button
+          type="button"
+          class="main-button fs-6 flex-fill"
+          (click)="copyLink()"
+        >
+          {{
+            (copied() ? "inAppBrowser.copied" : "inAppBrowser.copyLink")
+              | translate
+          }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal-backdrop show"></div>

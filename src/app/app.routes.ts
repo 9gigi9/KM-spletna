@@ -1,5 +1,4 @@
-import { NgModule } from '@angular/core';
-import { RouterModule, Routes } from '@angular/router';
+import { Routes } from '@angular/router';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { AfterPurchaseHuntSpecialComponent } from './pages/after-purchase/pages/after-purchase-hunt-special/after-purchase-hunt-special.component';
 import { AfterPurchaseHuntComponent } from './pages/after-purchase/pages/after-purchase-hunt/after-purchase-hunt.component';
@@ -19,7 +18,31 @@ export const routes: Routes = [
   { path: 'tickets-store/:id', component: EventDetailsComponent },
   { path: 'tickets-store', component: TicketsStoreComponent },
   { path: 'store', component: ProductsPageComponent },
+  // store/special must come before store/:id, otherwise "special" is read as an id
   { path: 'store/special', component: SpecialProductsPageComponent },
+  // product details are lazy because they pull in firestore (owned quizzes)
+  {
+    path: 'store/special/:id',
+    loadComponent: () =>
+      import('./pages/products/pages/product-details-page/product-details-page.component').then(
+        (m) => m.ProductDetailsPageComponent,
+      ),
+  },
+  {
+    path: 'store/:id',
+    loadComponent: () =>
+      import('./pages/products/pages/product-details-page/product-details-page.component').then(
+        (m) => m.ProductDetailsPageComponent,
+      ),
+  },
+  {
+    path: 'my-quizzes',
+    // lazy because it pulls in firestore
+    loadComponent: () =>
+      import('./pages/my-quizzes/my-quizzes.component').then(
+        (m) => m.MyQuizzesComponent,
+      ),
+  },
   { path: 'after-purchase', component: AfterPurchaseComponent },
   { path: 'after-purchase-hunt', component: AfterPurchaseHuntComponent },
   {
@@ -29,9 +52,3 @@ export const routes: Routes = [
   { path: '', redirectTo: '/about-us', pathMatch: 'full' }, // privzeta stran
   { path: '**', redirectTo: 'contact-us' }, // če je napačna pot
 ];
-
-@NgModule({
-  imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule],
-})
-export class AppRoutingModule {}

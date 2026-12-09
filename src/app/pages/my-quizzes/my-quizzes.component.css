@@ -1,0 +1,43 @@
+:host {
+  display: flex;
+  height: calc(100vh - 70px);
+  border-top: 1px solid var(--lighter-blue);
+}
+
+.quiz-list {
+  width: 220px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--lighter-blue);
+}
+
+.quiz-cover {
+  border: 3px solid transparent;
+  transition:
+    opacity 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.quiz-cover:not(.active) {
+  opacity: 0.5;
+}
+
+.quiz-cover:not(.active):hover {
+  opacity: 0.85;
+}
+
+.quiz-cover.active {
+  border-color: #ffb800;
+  box-shadow: 0 0 12px rgba(255, 184, 0, 0.6);
+}
+
+@media (max-width: 767.98px) {
+  .quiz-list {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--lighter-blue);
+  }
+
+  .quiz-cover {
+    width: 140px;
+  }
+}

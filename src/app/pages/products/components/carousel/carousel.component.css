@@ -1,0 +1,36 @@
+#carouselId {
+  height: 60vh;
+  max-height: 600px;
+}
+
+#carouselId .carousel-item {
+  transition-duration: 0.3s;
+}
+
+#carouselId .carousel-control-prev,
+#carouselId .carousel-control-next {
+  top: 35%;
+  bottom: 35%;
+}
+
+#carouselId .carousel-arrow {
+  font-size: 3rem;
+  color: #0c1421;
+  opacity: 0.5;
+}
+
+#carouselId .carousel-control-prev:hover .carousel-arrow,
+#carouselId .carousel-control-next:hover .carousel-arrow {
+  color: #ffd62e;
+}
+
+#carouselId img,
+#carouselId video {
+  border-radius: 0 !important;
+}
+
+@media (max-width: 768px) {
+  #carouselId {
+    height: 50vh;
+  }
+}

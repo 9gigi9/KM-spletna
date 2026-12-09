@@ -10,17 +10,22 @@ export interface TextPart {
 }
 
 export interface Product {
+  id: string;
   title: string;
   shortDesc: string;
   price: string;
   onDiscount: boolean;
-  discountPrice: string;
+  // computed from price and discountPercentage for produkti.json
+  discountPrice?: string;
   discountPercentage: string;
+  promoCode?: string;
   imgUrl: string;
   isDescArray: boolean;
   longDescArray: TextPart[];
   longDesc: string;
   gallery: ProductMedia[];
   stripeLink: string;
+  stripeTestLink?: string;
+  isHomeQuiz?: boolean;
+  bundleSize?: number;
 }
-
