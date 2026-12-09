@@ -87,6 +87,10 @@ export class ProductDetailsComponent {
 
   goToStripeLink() {
     const url = new URL(this.product().stripeLink);
+    const { onDiscount, promoCode } = this.product();
+    if (onDiscount && promoCode) {
+      url.searchParams.set('prefilled_promo_code', promoCode);
+    }
     if (this.homeQuiz()) {
       // the webhook reads client_reference_id to know who bought the quiz
       const user = this.authService.currentUser();

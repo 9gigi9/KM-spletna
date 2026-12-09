@@ -15,8 +15,10 @@ export interface Product {
   shortDesc: string;
   price: string;
   onDiscount: boolean;
-  discountPrice: string;
+  // computed from price and discountPercentage for produkti.json
+  discountPrice?: string;
   discountPercentage: string;
+  promoCode?: string;
   imgUrl: string;
   isDescArray: boolean;
   longDescArray: TextPart[];
