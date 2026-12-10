@@ -85,7 +85,9 @@
       }
     </div>
     <div class="description">
-      @if (product().isDescArray) {
+      @if (product().isDescHtml) {
+        <div [innerHTML]="product().longDesc | translate"></div>
+      } @else if (product().isDescArray) {
         @for (textPart of product().longDescArray; track textPart) {
           <span>
             @if (textPart.isBold) {

@@ -76,3 +76,13 @@ option {
   cursor: not-allowed;
   background-color: #ffb800;
 }
+
+/* Didact Gothic has no bold weight and Safari doesn't fake it, so thicken the outline instead.
+   font-weight: normal stops Chrome from also faking it, so bold looks the same in every browser. */
+strong,
+b,
+.fw-bold,
+.fake-bold {
+  font-weight: normal !important;
+  -webkit-text-stroke: 0.07em currentColor;
+}

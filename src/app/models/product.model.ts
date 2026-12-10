@@ -21,6 +21,7 @@ export interface Product {
   promoCode?: string;
   imgUrl: string;
   isDescArray: boolean;
+  isDescHtml?: boolean;
   longDescArray: TextPart[];
   longDesc: string;
   gallery: ProductMedia[];
