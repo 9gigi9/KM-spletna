@@ -7,7 +7,7 @@
     "onDiscount": true,
     "discountPercentage": "25",
     "promoCode": "KM25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "imgUrl": "assets/images/products/kviz-doma/dec26/image-alfa.png",
     "isDescArray": true,
     "longDescArray": [
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
@@ -18,10 +18,11 @@
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
     ],
     "gallery": [
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december1.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december2.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december3.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december4.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december5.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/fZucMY5vKcL8dya0Mig3706",
     "stripeTestLink": "https://buy.stripe.com/test_eVq9AV1MQ9msc8T1LL5J603",
@@ -35,7 +36,7 @@
     "onDiscount": true,
     "discountPercentage": "25",
     "promoCode": "KM25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "imgUrl": "assets/images/products/kviz-doma/dec26/image-bundle-two.png",
     "isDescArray": true,
     "longDescArray": [
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
@@ -46,10 +47,11 @@
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
     ],
     "gallery": [
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december1.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december2.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december3.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december4.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december5.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/eVq7sE0bqcL8bq252yg362q",
     "stripeTestLink": "https://buy.stripe.com/test_00wcN7gHKcyEb4P1LL5J606",
@@ -63,7 +65,7 @@
     "onDiscount": true,
     "discountPercentage": "25",
     "promoCode": "KM25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "imgUrl": "assets/images/products/kviz-doma/dec26/image-bundle-three.png",
     "isDescArray": true,
     "longDescArray": [
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
@@ -74,10 +76,11 @@
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
     ],
     "gallery": [
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december1.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december2.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december3.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december4.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december5.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/9B66oA1fu26u8dQ2Uqg362r",
     "stripeTestLink": "https://buy.stripe.com/test_fZu3cxdvycyE6Oz0HH5J607",
@@ -91,7 +94,7 @@
     "onDiscount": true,
     "discountPercentage": "25",
     "promoCode": "KM25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "imgUrl": "assets/images/products/kviz-doma/dec26/image-bundle-four.png",
     "isDescArray": true,
     "longDescArray": [
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
@@ -102,10 +105,11 @@
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
     ],
     "gallery": [
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
-      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december1.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december2.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december3.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december4.jpg" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/december/details/december5.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/bJe3co0bqbH4cu67aGg362s",
     "stripeTestLink": "https://buy.stripe.com/test_28E14p4Z20PWfl5aih5J608",
@@ -119,7 +123,7 @@
     "onDiscount": true,
     "discountPercentage": "25",
     "promoCode": "KM25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "imgUrl": "assets/images/products/kviz-doma/dec26/image-beta.png",
     "isDescArray": true,
     "longDescArray": [
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
@@ -147,7 +151,7 @@
     "onDiscount": true,
     "discountPercentage": "25",
     "promoCode": "KM25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "imgUrl": "assets/images/products/kviz-doma/dec26/image-gama.png",
     "isDescArray": true,
     "longDescArray": [
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
@@ -175,7 +179,7 @@
     "onDiscount": true,
     "discountPercentage": "25",
     "promoCode": "KM25",
-    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "imgUrl": "assets/images/products/kviz-doma/dec26/image-zeta.png",
     "isDescArray": true,
     "longDescArray": [
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
