@@ -1,6 +1,6 @@
 [
   {
-    "id": "quiz-hp",
+    "id": "quiz-alfa-2026",
     "title": "store.digitalQuizHP.title",
     "shortDesc": "store.digitalQuizHP.shortDesc",
     "price": "19,99",
@@ -16,7 +16,6 @@
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
       { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
-
     ],
     "gallery": [
       { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
@@ -24,8 +23,176 @@
       { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
       { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
     ],
-    "stripeLink": "https://buy.stripe.com/3cI7sE7DScL83XA9iOg360n",
-    "stripeTestLink": "https://buy.stripe.com/test_cNiaEZgHKcyEeh1dut5J601",
+    "stripeLink": "https://buy.stripe.com/fZucMY5vKcL8dya0Mig3706",
+    "stripeTestLink": "https://buy.stripe.com/test_eVq9AV1MQ9msc8T1LL5J603",
+    "isHomeQuiz": true
+  },
+  {
+    "id": "bundle-2",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
+    "price": "32,99",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/eVq7sE0bqcL8bq252yg362q",
+    "stripeTestLink": "https://buy.stripe.com/test_00wcN7gHKcyEb4P1LL5J606",
+    "bundleSize": 2
+  },
+  {
+    "id": "bundle-3",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
+    "price": "42,99",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/9B66oA1fu26u8dQ2Uqg362r",
+    "stripeTestLink": "https://buy.stripe.com/test_fZu3cxdvycyE6Oz0HH5J607",
+    "bundleSize": 3
+  },
+  {
+    "id": "bundle-4",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
+    "price": "49,99",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/bJe3co0bqbH4cu67aGg362s",
+    "stripeTestLink": "https://buy.stripe.com/test_28E14p4Z20PWfl5aih5J608",
+    "bundleSize": 4
+  },
+  {
+    "id": "quiz-beta-2026",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
+    "price": "19,99",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/8x228k1fueTg79M7aGg3708",
+    "stripeTestLink": "https://buy.stripe.com/test_7sYbJ377a9ms3Cnbml5J604",
+    "isHomeQuiz": true
+  },
+  {
+    "id": "quiz-gama-2026",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
+    "price": "19,99",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/3cI8wIf6kdPc0LoeD8g3707",
+    "stripeTestLink": "https://buy.stripe.com/test_00wbJ32QUbuA0qb2PP5J605",
+    "isHomeQuiz": true
+  },
+  {
+    "id": "quiz-zeta-2026",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
+    "price": "19,99",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/3cIeV6cYc8uScu666Cg3709",
+    "stripeTestLink": "https://buy.stripe.com/test_14AcN71MQ0PWc8TgGF5J609",
     "isHomeQuiz": true
   },
   {
@@ -53,6 +220,34 @@
       { "type": "image", "src": "assets/images/products/voucher/details/voucher5.jpg" }
     ],
     "stripeLink": "https://buy.stripe.com/6oU00cgao6mK3XA2Uqg3604"
+  },
+  {
+    "id": "quiz-hp",
+    "title": "store.digitalQuizHP.title",
+    "shortDesc": "store.digitalQuizHP.shortDesc",
+    "price": "19,99",
+    "onDiscount": true,
+    "discountPercentage": "25",
+    "promoCode": "KM25",
+    "imgUrl": "assets/images/products/kviz-doma/harrypotter.png",
+    "isDescArray": true,
+    "longDescArray": [
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part1" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part2" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part3" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part4" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part5" },
+      { "isBold": false, "newLine": true, "text": "store.digitalQuizHP.longDesc.part6" }
+    ],
+    "gallery": [
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp1.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp2.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp3.png" },
+      { "type": "image", "src": "assets/images/products/kviz-doma/summer-quizes/hp4.png" }
+    ],
+    "stripeLink": "https://buy.stripe.com/3cI7sE7DScL83XA9iOg360n",
+    "stripeTestLink": "https://buy.stripe.com/test_cNiaEZgHKcyEeh1dut5J601",
+    "isHomeQuiz": true
   },
   {
     "id": "treasure-hunt",
