@@ -21,10 +21,15 @@ DirectoryIndex index.html index.csr.html
 </IfModule>
 
 # Cache: HTML is always revalidated so a new deploy shows up without a hard
-# reload; JS/CSS have a content hash in the name, so they can be cached forever.
+# reload; JSON is cached for 5 minutes; JS/CSS have a content hash in the name, so they can be cached forever.
 <IfModule mod_headers.c>
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # translations and produkti.json have no hash in the name: use the cached copy
+  # for at most 5 minutes, so a changed price or text shows up soon after a deploy
+  <FilesMatch "\.json$">
+    Header set Cache-Control "max-age=300"
   </FilesMatch>
   <FilesMatch "-[A-Za-z0-9]{8}\.(js|css)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
