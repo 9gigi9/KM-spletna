@@ -15,15 +15,6 @@
         <p class="mb-0" [innerText]="'inAppBrowser.text' | translate"></p>
       </div>
       <div class="modal-footer flex-nowrap">
-        @if (isIos) {
-          <button
-            type="button"
-            class="btn btn-dark font-title flex-fill"
-            (click)="openInSafari()"
-          >
-            {{ "inAppBrowser.openInSafari" | translate }}
-          </button>
-        }
         <button
           type="button"
           class="main-button fs-6 flex-fill"
