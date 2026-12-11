@@ -23,14 +23,15 @@ export class QuizService {
       })
     : null;
 
-  // live, so new purchases from the stripe webhook show up without a reload
-  getPurchasedQuizIds(uid: string): Observable<string[]> {
-    if (!this.firestore) {
+  // live, so new purchases show up without a reload. By email, so
+  // gifts work before the person has ever signed in
+  getPurchasedQuizIds(email: string | null): Observable<string[]> {
+    if (!this.firestore || !email) {
       return of([]);
     }
     const purchases = query(
       collection(this.firestore, 'purchases'),
-      where('uid', '==', uid),
+      where('email', '==', email.toLowerCase()),
     );
     const accessStart = Date.now() - QUIZ_ACCESS_MS;
 

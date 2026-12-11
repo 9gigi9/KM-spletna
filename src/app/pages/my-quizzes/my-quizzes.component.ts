@@ -36,7 +36,7 @@ export class MyQuizzesComponent {
   readonly quizIds = rxResource({
     params: () => this.authService.currentUser(),
     stream: ({ params: user }) =>
-      user ? this.quizService.getPurchasedQuizIds(user.uid) : of([]),
+      user ? this.quizService.getPurchasedQuizIds(user.email) : of([]),
   });
 
   // Izberi kviz ki je v query parametru, ali pa prvi po vrsti

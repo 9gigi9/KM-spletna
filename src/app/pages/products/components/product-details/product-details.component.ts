@@ -51,7 +51,7 @@ export class ProductDetailsComponent {
         : undefined,
     stream: ({ params: user }) =>
       this.quizService
-        .getPurchasedQuizIds(user.uid)
+        .getPurchasedQuizIds(user.email)
         .pipe(catchError(() => of<string[]>([]))),
     defaultValue: [],
   });

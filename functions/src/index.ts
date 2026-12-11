@@ -110,7 +110,8 @@ async function handlePurchase(
     ]),
   ];
 
-  const email = await getUserEmail(uid);
+  // lower case, because purchases are looked up and checked in the rules by email
+  const email = (await getUserEmail(uid))?.toLowerCase();
   if (!email) {
     logger.error('home quiz paid by unknown user', {
       uid,
@@ -120,9 +121,10 @@ async function handlePurchase(
     return;
   }
 
-  // set instead of create: stripe can resend the same event
+  // set instead of create: stripe can resend the same event.
+  // Keyed by email like hand-added gifts (older purchases: <uid>_<quizId>)
   for (const quizId of quizIds) {
-    await db.doc(`purchases/${uid}_${quizId}`).set({
+    await db.doc(`purchases/${email}_${quizId}`).set({
       uid,
       email,
       quizId,
