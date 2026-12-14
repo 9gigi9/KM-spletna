@@ -8,6 +8,7 @@
     "ticketsStore": "Vstopnice",
     "noLoggedInUser": "Uporabnik ni vpisan",
     "logout": "Odjava",
+    "admin": "Admin",
     "signInWithGoogle": "Prijava z Googlom"
   },
   "store": {
@@ -216,5 +217,15 @@
     "text": "Če ste stran odprli preko Instagrama, Facebooka ali TikToka, vam Google prijave ne bo odobril.\n\nZa uspešno prijavo z Googlom kopirajte povezavo s klikom na spodnji gumb \"Kopiraj povezavo\" in jo odprite v vašem privzetem brskalniku (Safari, Chrome ...).",
     "copyLink": "Kopiraj povezavo",
     "copied": "Povezava kopirana ✓"
+  },
+  "admin": {
+    "title": "Podari kviz",
+    "info": "Kviz bo viden v »Mojih kvizih«, ko se oseba prijavi z Googlom s tem emailom (tudi če se še nikoli ni). Dostop velja 6 mesecev.",
+    "email": "Google email",
+    "quizzes": "Kvizi",
+    "gift": "Podari",
+    "gifting": "Podarjam ...",
+    "gifted": "Podarjeno {{email}}: {{titles}}",
+    "error": "Napaka: {{message}}"
   }
 }

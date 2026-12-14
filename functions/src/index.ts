@@ -3,7 +3,7 @@ import { initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
 import { FieldValue, Firestore, getFirestore } from 'firebase-admin/firestore';
 import { logger, setGlobalOptions } from 'firebase-functions';
-import { onRequest } from 'firebase-functions/https';
+import { HttpsError, onCall, onRequest } from 'firebase-functions/https';
 import { defineSecret } from 'firebase-functions/params';
 import Stripe from 'stripe';
 
@@ -12,6 +12,8 @@ initializeApp();
 
 const stripeSecretKey = defineSecret('STRIPE_SECRET_KEY');
 const stripeWebhookSecret = defineSecret('STRIPE_WEBHOOK_SECRET');
+
+const serviceAccount = `deljenje-kvizov@${process.env.GCLOUD_PROJECT}.iam.gserviceaccount.com`;
 
 const driveClient = drive({
   version: 'v3',
@@ -23,7 +25,7 @@ const driveClient = drive({
 export const stripeWebhook = onRequest(
   {
     secrets: [stripeSecretKey, stripeWebhookSecret],
-    serviceAccount: `deljenje-kvizov@${process.env.GCLOUD_PROJECT}.iam.gserviceaccount.com`,
+    serviceAccount,
   },
   async (req, res) => {
     const stripe = new Stripe(stripeSecretKey.value());
@@ -121,28 +123,55 @@ async function handlePurchase(
     return;
   }
 
-  // set instead of create: stripe can resend the same event.
-  // Keyed by email like hand-added gifts (older purchases: <uid>_<quizId>)
   for (const quizId of quizIds) {
-    await db.doc(`purchases/${email}_${quizId}`).set({
-      uid,
-      email,
-      quizId,
-      purchasedAt: FieldValue.serverTimestamp(),
-      stripeSessionId: session.id,
-    });
-
-    const googleFileId: string = (await db.doc(`quizzes/${quizId}`).get()).get(
-      'googleFileId',
-    );
-    await driveClient.permissions.create({
-      fileId: googleFileId,
-      sendNotificationEmail: false,
-      supportsAllDrives: true,
-      requestBody: { type: 'user', role: 'reader', emailAddress: email },
-    });
+    await grantQuiz(db, email, quizId, { uid, stripeSessionId: session.id });
   }
   logger.info('quizzes bought', { uid, email, quizIds, session: session.id });
+}
+
+// admins (admins/<email>) give quizzes to any Google email
+export const giftQuiz = onCall({ serviceAccount }, async (request) => {
+  const db = getFirestore();
+  const token = request.auth?.token;
+  const adminEmail = token?.email_verified ? token.email?.toLowerCase() : '';
+  if (!adminEmail || !(await db.doc(`admins/${adminEmail}`).get()).exists) {
+    throw new HttpsError('permission-denied', 'Nisi administrator.');
+  }
+
+  const email = String(request.data.email).trim().toLowerCase();
+  for (const quizId of request.data.quizIds as string[]) {
+    try {
+      await grantQuiz(db, email, quizId, { giftedBy: adminEmail });
+    } catch (error) {
+      logger.warn('gift failed', { email, quizId, error });
+      throw new HttpsError('internal', `Kviz ${quizId} ni bil podarjen.`);
+    }
+  }
+});
+
+// share first, then save, so a failed share saves nothing.
+// set, not create: stripe can resend the same event
+async function grantQuiz(
+  db: Firestore,
+  email: string,
+  quizId: string,
+  extraFields: Record<string, string>,
+) {
+  const googleFileId: string = (await db.doc(`quizzes/${quizId}`).get()).get(
+    'googleFileId',
+  );
+  await driveClient.permissions.create({
+    fileId: googleFileId,
+    sendNotificationEmail: false,
+    supportsAllDrives: true,
+    requestBody: { type: 'user', role: 'reader', emailAddress: email },
+  });
+  await db.doc(`purchases/${email}_${quizId}`).set({
+    ...extraFields,
+    email,
+    quizId,
+    purchasedAt: FieldValue.serverTimestamp(),
+  });
 }
 
 // the selection comes from the browser, so check it against what was paid

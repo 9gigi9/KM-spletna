@@ -8,6 +8,7 @@
     "ticketsStore": "Quiz tickets",
     "noLoggedInUser": "User is not logged in",
     "logout": "Logout",
+    "admin": "Admin",
     "signInWithGoogle": "Sign in with Google"
   },
   "store": {
@@ -236,5 +237,15 @@
     "text": "If you opened this page through Instagram, Facebook or TikTok, Google will not approve your sign-in.\n\nTo sign in with Google, copy the link by clicking the \"Copy link\" button below and open it in your default browser (Safari, Chrome ...).",
     "copyLink": "Copy link",
     "copied": "Link copied ✓"
+  },
+  "admin": {
+    "title": "Gift a quiz",
+    "info": "The quiz will show in \"My quizzes\" once the person signs in with Google using this email (even if they never have before). Access lasts 6 months.",
+    "email": "Google email",
+    "quizzes": "Quizzes",
+    "gift": "Gift",
+    "gifting": "Gifting ...",
+    "gifted": "Gifted to {{email}}: {{titles}}",
+    "error": "Error: {{message}}"
   }
 }

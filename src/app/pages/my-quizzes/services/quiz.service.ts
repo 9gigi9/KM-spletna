@@ -3,25 +3,18 @@ import {
   collection,
   doc,
   getDoc,
-  initializeFirestore,
   onSnapshot,
   query,
   QuerySnapshot,
   where,
 } from 'firebase/firestore';
 import { catchError, from, map, Observable, of } from 'rxjs';
-import { FirebaseService } from '../../../services/firebase.service';
+import { FirestoreService } from '../../../services/firestore.service';
 import { QUIZ_ACCESS_MS } from '../constants/quiz-access';
 
 @Injectable({ providedIn: 'root' })
 export class QuizService {
-  // firestore lives here, not in FirebaseService, so it loads only with my-quizzes
-  private readonly firebase = inject(FirebaseService);
-  private readonly firestore = this.firebase.isBrowser
-    ? initializeFirestore(this.firebase.app, {
-        experimentalForceLongPolling: true,
-      })
-    : null;
+  private readonly firestore = inject(FirestoreService).firestore;
 
   // live, so new purchases show up without a reload. By email, so
   // gifts work before the person has ever signed in

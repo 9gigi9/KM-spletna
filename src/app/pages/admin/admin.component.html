@@ -1,0 +1,58 @@
+<div class="container py-5" style="max-width: 40rem">
+  @if (!isAdmin.value()) {
+    <app-loading />
+  } @else {
+    <h2 class="font-title mb-4">{{ "admin.title" | translate }}</h2>
+    <p>{{ "admin.info" | translate }}</p>
+    <form
+      class="d-flex flex-column gap-3"
+      (submit)="$event.preventDefault(); gift()"
+    >
+      <div>
+        <label class="form-label" for="gift-email">{{
+          "admin.email" | translate
+        }}</label>
+        <input
+          id="gift-email"
+          class="form-control"
+          type="email"
+          name="email"
+          required
+          [value]="email()"
+          (input)="email.set($any($event.target).value)"
+        />
+      </div>
+      <fieldset>
+        <legend class="form-label fs-6">
+          {{ "admin.quizzes" | translate }}
+        </legend>
+        @for (quiz of quizzes(); track quiz.id) {
+          <div class="form-check">
+            <input
+              class="form-check-input"
+              type="checkbox"
+              [id]="'gift-' + quiz.id"
+              [checked]="quizIds().includes(quiz.id)"
+              (change)="toggleQuiz(quiz.id)"
+            />
+            <label class="form-check-label" [for]="'gift-' + quiz.id">
+              {{ quiz.title | translate }}
+            </label>
+          </div>
+        }
+      </fieldset>
+      <button
+        type="submit"
+        class="main-button align-self-start"
+        [disabled]="sending() || !email().trim() || !quizIds().length"
+      >
+        {{ (sending() ? "admin.gifting" : "admin.gift") | translate }}
+      </button>
+      @if (message(); as message) {
+        <p [class]="message.error ? 'text-danger' : 'text-success'">
+          {{ message.text }}
+        </p>
+      }
+    </form>
+  }
+</div>

@@ -43,6 +43,12 @@ export const routes: Routes = [
         (m) => m.MyQuizzesComponent,
       ),
   },
+  {
+    // only for admins (admins/<email> in firestore); lazy because of firestore
+    path: 'admin',
+    loadComponent: () =>
+      import('./pages/admin/admin.component').then((m) => m.AdminComponent),
+  },
   { path: 'after-purchase', component: AfterPurchaseComponent },
   { path: 'after-purchase-hunt', component: AfterPurchaseHuntComponent },
   {
